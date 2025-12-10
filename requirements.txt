@@ -1,0 +1,22 @@
+# Data Processing with Polars
+polars
+numpy
+
+# Database connectors
+sqlalchemy
+psycopg2-binary
+pymysql
+
+# Cloud storage
+boto3
+
+
+# Utilities
+python-dotenv
+requests
+
+# Performance monitoring
+memory-profiler
+
+# Progress tracking
+tqdm

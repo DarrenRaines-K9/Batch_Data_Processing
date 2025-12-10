@@ -1,0 +1,1035 @@
+2025-12-09 19:18:20,844 - INFO - ============================================================
+2025-12-09 19:18:20,844 - INFO - Starting ETL Pipeline
+2025-12-09 19:18:20,844 - INFO - ============================================================
+2025-12-09 19:18:20,844 - INFO - 
+[Stage 1/3] Raw to Clean
+2025-12-09 19:18:20,844 - INFO - ------------------------------------------------------------
+2025-12-09 19:18:20,975 - INFO - Bucket 'raw' already exists
+2025-12-09 19:18:20,984 - INFO - Created bucket 'clean'
+2025-12-09 19:18:20,989 - INFO - Processing: nppes_sample.csv
+2025-12-09 19:18:21,025 - ERROR - Pipeline failed: could not parse `ME74685` as dtype `i64` at column 'Provider License Number_6' (column number 69)
+
+The current offset in the file is 877 bytes.
+
+You might want to try:
+- increasing `infer_schema_length` (e.g. `infer_schema_length=10000`),
+- specifying correct dtype with the `schema_overrides` argument
+- setting `ignore_errors` to `True`,
+- adding `ME74685` to the `null_values` list.
+
+Original error: ```invalid primitive value found during CSV parsing```
+2025-12-09 19:19:54,383 - INFO - ============================================================
+2025-12-09 19:19:54,384 - INFO - Starting ETL Pipeline
+2025-12-09 19:19:54,384 - INFO - ============================================================
+2025-12-09 19:19:54,384 - INFO - 
+[Stage 1/3] Raw to Clean
+2025-12-09 19:19:54,384 - INFO - ------------------------------------------------------------
+2025-12-09 19:19:54,477 - INFO - Bucket 'raw' already exists
+2025-12-09 19:19:54,480 - INFO - Bucket 'clean' already exists
+2025-12-09 19:19:54,483 - INFO - Processing: nppes_sample.csv
+2025-12-09 19:19:54,556 - ERROR - Pipeline failed: invalid series dtype: expected `String`, got `i64` for series with name `NPI`
+2025-12-09 19:27:24,627 - INFO - ============================================================
+2025-12-09 19:27:24,628 - INFO - Starting ETL Pipeline
+2025-12-09 19:27:24,628 - INFO - ============================================================
+2025-12-09 19:27:24,628 - INFO - 
+[Stage 1/3] Raw to Clean
+2025-12-09 19:27:24,628 - INFO - ------------------------------------------------------------
+2025-12-09 19:27:24,727 - INFO - Bucket 'raw' already exists
+2025-12-09 19:27:24,730 - INFO - Bucket 'clean' already exists
+2025-12-09 19:27:24,737 - INFO - Processing: nppes_sample.csv
+2025-12-09 19:27:24,901 - INFO - Uploaded: sample_clean.csv
+2025-12-09 19:27:24,914 - INFO - Transfer completed!🚚
+2025-12-09 19:27:24,914 - INFO - [Stage 1/3] Completed
+
+2025-12-09 19:27:24,914 - INFO - [Stage 2/3] Clean to Postgres
+2025-12-09 19:27:24,914 - INFO - ------------------------------------------------------------
+2025-12-09 19:27:25,013 - ERROR - Pipeline failed: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+
+2025-12-09 19:28:21,135 - INFO - ============================================================
+2025-12-09 19:28:21,135 - INFO - Starting ETL Pipeline
+2025-12-09 19:28:21,135 - INFO - ============================================================
+2025-12-09 19:28:21,135 - INFO - 
+[Stage 1/3] Raw to Clean
+2025-12-09 19:28:21,135 - INFO - ------------------------------------------------------------
+2025-12-09 19:28:21,204 - INFO - Bucket 'raw' already exists
+2025-12-09 19:28:21,207 - INFO - Bucket 'clean' already exists
+2025-12-09 19:28:21,211 - INFO - Processing: nppes_sample.csv
+2025-12-09 19:28:21,342 - INFO - Uploaded: sample_clean.csv
+2025-12-09 19:28:21,354 - INFO - Transfer completed!🚚
+2025-12-09 19:28:21,354 - INFO - [Stage 1/3] Completed
+
+2025-12-09 19:28:21,354 - INFO - [Stage 2/3] Clean to Postgres
+2025-12-09 19:28:21,354 - INFO - ------------------------------------------------------------
+2025-12-09 19:28:21,387 - INFO - Processing: sample_clean.csv
+2025-12-09 19:28:21,415 - INFO - Table 'capitals_data' created successfully
+2025-12-09 19:28:21,416 - ERROR - Pipeline failed: No module named 'numpy'
+2025-12-09 19:29:16,459 - INFO - ============================================================
+2025-12-09 19:29:16,459 - INFO - Starting ETL Pipeline
+2025-12-09 19:29:16,460 - INFO - ============================================================
+2025-12-09 19:29:16,460 - INFO - 
+[Stage 1/3] Raw to Clean
+2025-12-09 19:29:16,460 - INFO - ------------------------------------------------------------
+2025-12-09 19:29:16,525 - INFO - Bucket 'raw' already exists
+2025-12-09 19:29:16,527 - INFO - Bucket 'clean' already exists
+2025-12-09 19:29:16,533 - INFO - Processing: nppes_sample.csv
+2025-12-09 19:29:16,681 - INFO - Uploaded: sample_clean.csv
+2025-12-09 19:29:16,696 - INFO - Transfer completed!🚚
+2025-12-09 19:29:16,697 - INFO - [Stage 1/3] Completed
+
+2025-12-09 19:29:16,697 - INFO - [Stage 2/3] Clean to Postgres
+2025-12-09 19:29:16,697 - INFO - ------------------------------------------------------------
+2025-12-09 19:29:16,765 - INFO - Processing: sample_clean.csv
+2025-12-09 19:29:16,791 - INFO - Table 'capitals_data' created successfully
+2025-12-09 19:29:17,917 - INFO - Inserted 1000 rows into 'capitals_data'
+2025-12-09 19:29:17,918 - INFO - Loaded sample_clean.csv into PostgreSQL table 'capitals_data'
+2025-12-09 19:29:17,918 - INFO - Transfer to PostgreSQL completed!
+2025-12-09 19:29:17,926 - INFO - [Stage 2/3] Completed
+
+2025-12-09 19:29:17,926 - INFO - [Stage 3/3] Postgres to Gold
+2025-12-09 19:29:17,926 - INFO - ------------------------------------------------------------
+2025-12-09 19:29:17,941 - INFO - Created bucket 'gold'
+2025-12-09 19:29:17,948 - INFO - Reading data from PostgreSQL table 'capitals_data'
+2025-12-09 19:29:17,973 - ERROR - Pipeline failed: could not append value: "RWJ BARNABAS HEALTH INC" of type: str to the builder; make sure that all rows have the same schema or consider increasing `infer_schema_length`
+
+it might also be that a value overflows the data-type's capacity
+2025-12-09 19:30:11,725 - INFO - ============================================================
+2025-12-09 19:30:11,726 - INFO - Starting ETL Pipeline
+2025-12-09 19:30:11,726 - INFO - ============================================================
+2025-12-09 19:30:11,726 - INFO - 
+[Stage 1/3] Raw to Clean
+2025-12-09 19:30:11,726 - INFO - ------------------------------------------------------------
+2025-12-09 19:30:11,787 - INFO - Bucket 'raw' already exists
+2025-12-09 19:30:11,790 - INFO - Bucket 'clean' already exists
+2025-12-09 19:30:11,794 - INFO - Processing: nppes_sample.csv
+2025-12-09 19:30:11,945 - INFO - Uploaded: sample_clean.csv
+2025-12-09 19:30:11,960 - INFO - Transfer completed!🚚
+2025-12-09 19:30:11,960 - INFO - [Stage 1/3] Completed
+
+2025-12-09 19:30:11,960 - INFO - [Stage 2/3] Clean to Postgres
+2025-12-09 19:30:11,960 - INFO - ------------------------------------------------------------
+2025-12-09 19:30:11,996 - INFO - Processing: sample_clean.csv
+2025-12-09 19:30:12,021 - INFO - Table 'capitals_data' created successfully
+2025-12-09 19:30:12,234 - INFO - Inserted 1000 rows into 'capitals_data'
+2025-12-09 19:30:12,235 - INFO - Loaded sample_clean.csv into PostgreSQL table 'capitals_data'
+2025-12-09 19:30:12,235 - INFO - Transfer to PostgreSQL completed!
+2025-12-09 19:30:12,242 - INFO - [Stage 2/3] Completed
+
+2025-12-09 19:30:12,242 - INFO - [Stage 3/3] Postgres to Gold
+2025-12-09 19:30:12,242 - INFO - ------------------------------------------------------------
+2025-12-09 19:30:12,249 - INFO - Bucket 'gold' already exists
+2025-12-09 19:30:12,258 - INFO - Reading data from PostgreSQL table 'capitals_data'
+2025-12-09 19:30:12,795 - ERROR - Pipeline failed: could not append value: "RWJ BARNABAS HEALTH INC" of type: str to the builder; make sure that all rows have the same schema or consider increasing `infer_schema_length`
+
+it might also be that a value overflows the data-type's capacity
+2025-12-09 19:30:50,691 - INFO - ============================================================
+2025-12-09 19:30:50,691 - INFO - Starting ETL Pipeline
+2025-12-09 19:30:50,691 - INFO - ============================================================
+2025-12-09 19:30:50,691 - INFO - 
+[Stage 1/3] Raw to Clean
+2025-12-09 19:30:50,691 - INFO - ------------------------------------------------------------
+2025-12-09 19:30:50,763 - INFO - Bucket 'raw' already exists
+2025-12-09 19:30:50,765 - INFO - Bucket 'clean' already exists
+2025-12-09 19:30:50,769 - INFO - Processing: nppes_sample.csv
+2025-12-09 19:30:50,872 - INFO - Uploaded: sample_clean.csv
+2025-12-09 19:30:50,884 - INFO - Transfer completed!🚚
+2025-12-09 19:30:50,884 - INFO - [Stage 1/3] Completed
+
+2025-12-09 19:30:50,884 - INFO - [Stage 2/3] Clean to Postgres
+2025-12-09 19:30:50,884 - INFO - ------------------------------------------------------------
+2025-12-09 19:30:50,908 - INFO - Processing: sample_clean.csv
+2025-12-09 19:30:50,953 - INFO - Table 'capitals_data' created successfully
+2025-12-09 19:30:51,151 - INFO - Inserted 1000 rows into 'capitals_data'
+2025-12-09 19:30:51,152 - INFO - Loaded sample_clean.csv into PostgreSQL table 'capitals_data'
+2025-12-09 19:30:51,152 - INFO - Transfer to PostgreSQL completed!
+2025-12-09 19:30:51,159 - INFO - [Stage 2/3] Completed
+
+2025-12-09 19:30:51,159 - INFO - [Stage 3/3] Postgres to Gold
+2025-12-09 19:30:51,159 - INFO - ------------------------------------------------------------
+2025-12-09 19:30:51,165 - INFO - Bucket 'gold' already exists
+2025-12-09 19:30:51,171 - INFO - Reading data from PostgreSQL table 'capitals_data'
+2025-12-09 19:30:51,363 - INFO - Read 3000 rows from PostgreSQL
+2025-12-09 19:30:51,392 - INFO - Uploaded to gold bucket: capitals_gold.csv
+2025-12-09 19:30:51,392 - INFO - Transfer to gold bucket completed!
+2025-12-09 19:30:51,392 - INFO - [Stage 3/3] Completed
+
+2025-12-09 19:30:51,392 - INFO - ============================================================
+2025-12-09 19:30:51,393 - INFO - Pipeline completed successfully!
+2025-12-09 19:30:51,393 - INFO - ============================================================
+2025-12-09 19:35:19,331 - INFO - ============================================================
+2025-12-09 19:35:19,331 - INFO - Starting ETL Pipeline
+2025-12-09 19:35:19,331 - INFO - ============================================================
+2025-12-09 19:35:19,331 - INFO - 
+[Stage 1/3] Raw to Clean
+2025-12-09 19:35:19,331 - INFO - ------------------------------------------------------------
+2025-12-09 19:35:19,398 - INFO - Bucket 'raw' already exists
+2025-12-09 19:35:19,400 - INFO - Bucket 'clean' already exists
+2025-12-09 19:35:19,406 - INFO - Processing: nppes_sample.csv
+2025-12-09 19:35:19,583 - INFO - Uploaded: sample_clean.csv
+2025-12-09 19:35:19,596 - INFO - Transfer completed!🚚
+2025-12-09 19:35:19,597 - INFO - [Stage 1/3] Completed
+
+2025-12-09 19:35:19,597 - INFO - [Stage 2/3] Clean to Postgres
+2025-12-09 19:35:19,597 - INFO - ------------------------------------------------------------
+2025-12-09 19:35:19,638 - INFO - Processing: sample_clean.csv
+2025-12-09 19:35:19,672 - INFO - Table 'sample_data' created successfully
+2025-12-09 19:35:19,905 - INFO - Inserted 1000 rows into 'sample_data'
+2025-12-09 19:35:19,906 - INFO - Loaded sample_clean.csv into PostgreSQL table 'sample_data'
+2025-12-09 19:35:19,906 - INFO - Transfer to PostgreSQL completed!
+2025-12-09 19:35:19,915 - INFO - [Stage 2/3] Completed
+
+2025-12-09 19:35:19,915 - INFO - [Stage 3/3] Postgres to Gold
+2025-12-09 19:35:19,915 - INFO - ------------------------------------------------------------
+2025-12-09 19:35:19,924 - INFO - Bucket 'gold' already exists
+2025-12-09 19:35:19,932 - INFO - Reading data from PostgreSQL table 'sample_data'
+2025-12-09 19:35:20,086 - INFO - Read 1000 rows from PostgreSQL
+2025-12-09 19:35:20,104 - INFO - Uploaded to gold bucket: sample_gold.csv
+2025-12-09 19:35:20,104 - INFO - Transfer to gold bucket completed!
+2025-12-09 19:35:20,104 - INFO - [Stage 3/3] Completed
+
+2025-12-09 19:35:20,104 - INFO - ============================================================
+2025-12-09 19:35:20,104 - INFO - Pipeline completed successfully!
+2025-12-09 19:35:20,104 - INFO - ============================================================
+2025-12-09 19:43:05,490 - INFO - ============================================================
+2025-12-09 19:43:05,490 - INFO - Starting ETL Pipeline
+2025-12-09 19:43:05,490 - INFO - ============================================================
+2025-12-09 19:43:05,491 - INFO - 
+[Stage 1/3] Raw to Clean
+2025-12-09 19:43:05,491 - INFO - ------------------------------------------------------------
+2025-12-09 19:43:05,595 - INFO - Bucket 'raw' already exists
+2025-12-09 19:43:05,597 - INFO - Bucket 'clean' already exists
+2025-12-09 19:43:05,602 - INFO - Processing: npidata_pfile_20050523-20250413.csv
+2025-12-09 19:43:05,610 - ERROR - Pipeline failed: An error occurred while reading from response stream: ("Connection broken: OSError(22, 'Invalid argument')", OSError(22, 'Invalid argument'))
+2025-12-09 19:44:25,364 - INFO - ============================================================
+2025-12-09 19:44:25,364 - INFO - Starting ETL Pipeline
+2025-12-09 19:44:25,364 - INFO - ============================================================
+2025-12-09 19:44:25,365 - INFO - 
+[Stage 1/3] Raw to Clean
+2025-12-09 19:44:25,365 - INFO - ------------------------------------------------------------
+2025-12-09 19:44:25,443 - INFO - Bucket 'raw' already exists
+2025-12-09 19:44:25,445 - INFO - Bucket 'clean' already exists
+2025-12-09 19:44:25,453 - INFO - Processing: npidata_pfile_20050523-20250413.csv
+2025-12-09 19:48:46,089 - INFO - ============================================================
+2025-12-09 19:48:46,089 - INFO - Starting ETL Pipeline
+2025-12-09 19:48:46,089 - INFO - ============================================================
+2025-12-09 19:48:46,089 - INFO - 
+[Stage 1/3] Raw to Clean
+2025-12-09 19:48:46,089 - INFO - ------------------------------------------------------------
+2025-12-09 19:48:46,188 - INFO - Bucket 'raw' already exists
+2025-12-09 19:48:46,190 - INFO - Bucket 'clean' already exists
+2025-12-09 19:48:46,198 - INFO - Processing: npidata_pfile_20050523-20250413.csv
+2025-12-09 19:48:46,199 - INFO - Downloading npidata_pfile_20050523-20250413.csv to temporary file...
+2025-12-09 19:49:30,160 - INFO - Scanning CSV with lazy evaluation...
+2025-12-09 19:49:30,387 - INFO - Collecting and processing data with streaming...
+2025-12-09 19:50:51,517 - INFO - Uploaded: sample_clean.csv
+2025-12-09 19:50:51,774 - INFO - Processing: nppes_sample.csv
+2025-12-09 19:50:51,792 - INFO - Downloading nppes_sample.csv to temporary file...
+2025-12-09 19:50:51,880 - INFO - Scanning CSV with lazy evaluation...
+2025-12-09 19:50:51,903 - INFO - Collecting and processing data with streaming...
+2025-12-09 19:50:51,983 - INFO - Uploaded: sample_clean.csv
+2025-12-09 19:50:51,992 - INFO - Transfer completed!🚚
+2025-12-09 19:50:51,996 - INFO - [Stage 1/3] Completed
+
+2025-12-09 19:50:51,996 - INFO - [Stage 2/3] Clean to Postgres
+2025-12-09 19:50:51,997 - INFO - ------------------------------------------------------------
+2025-12-09 19:50:52,119 - INFO - Processing: sample_clean.csv
+2025-12-09 19:50:52,152 - INFO - Table 'sample_data' created successfully
+2025-12-09 19:50:52,403 - INFO - Inserted 1000 rows into 'sample_data'
+2025-12-09 19:50:52,404 - INFO - Loaded sample_clean.csv into PostgreSQL table 'sample_data'
+2025-12-09 19:50:52,404 - INFO - Transfer to PostgreSQL completed!
+2025-12-09 19:50:52,412 - INFO - [Stage 2/3] Completed
+
+2025-12-09 19:50:52,412 - INFO - [Stage 3/3] Postgres to Gold
+2025-12-09 19:50:52,412 - INFO - ------------------------------------------------------------
+2025-12-09 19:50:52,417 - INFO - Bucket 'gold' already exists
+2025-12-09 19:50:52,423 - INFO - Reading data from PostgreSQL table 'sample_data'
+2025-12-09 19:50:52,641 - INFO - Read 2000 rows from PostgreSQL
+2025-12-09 19:50:52,676 - INFO - Uploaded to gold bucket: sample_gold.csv
+2025-12-09 19:50:52,676 - INFO - Transfer to gold bucket completed!
+2025-12-09 19:50:52,676 - INFO - [Stage 3/3] Completed
+
+2025-12-09 19:50:52,676 - INFO - ============================================================
+2025-12-09 19:50:52,676 - INFO - Pipeline completed successfully!
+2025-12-09 19:50:52,676 - INFO - ============================================================
+2025-12-09 19:55:12,238 - INFO - ============================================================
+2025-12-09 19:55:12,238 - INFO - Starting ETL Pipeline
+2025-12-09 19:55:12,238 - INFO - ============================================================
+2025-12-09 19:55:12,238 - INFO - 
+[Stage 1/3] Raw to Clean
+2025-12-09 19:55:12,238 - INFO - ------------------------------------------------------------
+2025-12-09 19:55:12,328 - INFO - Bucket 'raw' already exists
+2025-12-09 19:55:12,330 - INFO - Bucket 'clean' already exists
+2025-12-09 19:55:12,332 - INFO - Processing: npidata_pfile_20050523-20250413.csv
+2025-12-09 19:55:12,332 - INFO - Downloading npidata_pfile_20050523-20250413.csv to temporary file...
+2025-12-09 19:55:55,874 - INFO - Scanning CSV with lazy evaluation...
+2025-12-09 19:55:55,983 - INFO - Collecting and processing data with streaming...
+2025-12-09 19:57:22,796 - INFO - Uploaded: sample_clean.csv
+2025-12-09 19:57:23,613 - INFO - Transfer completed!🚚
+2025-12-09 19:57:23,630 - INFO - [Stage 1/3] Completed
+
+2025-12-09 19:57:23,630 - INFO - [Stage 2/3] Clean to Postgres
+2025-12-09 19:57:23,630 - INFO - ------------------------------------------------------------
+2025-12-09 19:57:23,858 - INFO - Processing: sample_clean.csv
+2025-12-09 20:01:55,643 - INFO - ============================================================
+2025-12-09 20:01:55,643 - INFO - Starting ETL Pipeline
+2025-12-09 20:01:55,643 - INFO - ============================================================
+2025-12-09 20:01:55,643 - INFO - 
+[Stage 1/3] Raw to Clean
+2025-12-09 20:01:55,643 - INFO - ------------------------------------------------------------
+2025-12-09 20:01:55,728 - INFO - Bucket 'raw' already exists
+2025-12-09 20:01:55,729 - INFO - Bucket 'clean' already exists
+2025-12-09 20:01:55,732 - INFO - Processing: npidata_pfile_20050523-20250413.csv
+2025-12-09 20:01:55,733 - INFO - Downloading npidata_pfile_20050523-20250413.csv to temporary file...
+2025-12-09 20:02:39,759 - INFO - Scanning CSV with lazy evaluation...
+2025-12-09 20:02:40,053 - INFO - Collecting and processing data with streaming...
+2025-12-09 20:04:03,043 - INFO - Uploaded: sample_clean.csv
+2025-12-09 20:04:03,243 - INFO - Transfer completed!🚚
+2025-12-09 20:04:03,251 - INFO - [Stage 1/3] Completed
+
+2025-12-09 20:04:03,251 - INFO - [Stage 2/3] Clean to Postgres
+2025-12-09 20:04:03,251 - INFO - ------------------------------------------------------------
+2025-12-09 20:04:03,467 - INFO - Processing: sample_clean.csv
+2025-12-09 20:04:03,468 - INFO - Downloading sample_clean.csv to temporary file: /var/folders/hl/jb8ttjmj09b7wcl1t9q8d3l80000gn/T/tmp1dnt96em.csv
+2025-12-09 20:04:24,771 - INFO - Table 'sample_data' created successfully
+2025-12-09 20:04:24,772 - INFO - Starting batched insert with batch_size=50000
+2025-12-09 20:04:25,854 - INFO - Cleaned up temporary file: /var/folders/hl/jb8ttjmj09b7wcl1t9q8d3l80000gn/T/tmp1dnt96em.csv
+2025-12-09 20:04:25,854 - ERROR - Pipeline failed: invalid input syntax for type double precision: "200077510A"
+LINE 1: ...8457750',5.0,'NM',NULL,'1942203187',5.0,'VA',NULL,'200077510...
+                                                             ^
+
+2025-12-09 20:06:47,850 - INFO - ============================================================
+2025-12-09 20:06:47,850 - INFO - Starting ETL Pipeline
+2025-12-09 20:06:47,850 - INFO - ============================================================
+2025-12-09 20:06:47,850 - INFO - 
+[Stage 1/3] Raw to Clean
+2025-12-09 20:06:47,850 - INFO - ------------------------------------------------------------
+2025-12-09 20:06:47,913 - INFO - Bucket 'raw' already exists
+2025-12-09 20:06:47,914 - INFO - Bucket 'clean' already exists
+2025-12-09 20:06:47,918 - INFO - Processing: npidata_pfile_20050523-20250413.csv
+2025-12-09 20:06:47,918 - INFO - Downloading npidata_pfile_20050523-20250413.csv to temporary file...
+2025-12-09 20:07:31,827 - INFO - Scanning CSV with lazy evaluation...
+2025-12-09 20:07:31,974 - INFO - Collecting and processing data with streaming...
+2025-12-09 20:08:57,257 - INFO - Uploaded: sample_clean.csv
+2025-12-09 20:08:57,948 - INFO - Transfer completed!🚚
+2025-12-09 20:08:57,998 - INFO - [Stage 1/3] Completed
+
+2025-12-09 20:08:57,998 - INFO - [Stage 2/3] Clean to Postgres
+2025-12-09 20:08:57,998 - INFO - ------------------------------------------------------------
+2025-12-09 20:08:58,229 - INFO - Processing: sample_clean.csv
+2025-12-09 20:08:58,232 - INFO - Downloading sample_clean.csv to temporary file: /var/folders/hl/jb8ttjmj09b7wcl1t9q8d3l80000gn/T/tmp1vtwu6wh.csv
+2025-12-09 20:09:16,957 - INFO - Table 'sample_data' created successfully
+2025-12-09 20:09:16,957 - INFO - Starting batched insert with batch_size=50000
+2025-12-09 20:09:22,149 - INFO - Batch 1: Inserted 29967 rows (Total: 29967)
+2025-12-09 20:09:26,307 - INFO - Batch 2: Inserted 30085 rows (Total: 60052)
+2025-12-09 20:09:30,585 - INFO - Batch 3: Inserted 30134 rows (Total: 90186)
+2025-12-09 20:09:34,942 - INFO - Batch 4: Inserted 30301 rows (Total: 120487)
+2025-12-09 20:09:39,182 - INFO - Batch 5: Inserted 30213 rows (Total: 150700)
+2025-12-09 20:09:43,487 - INFO - Batch 6: Inserted 30375 rows (Total: 181075)
+2025-12-09 20:09:47,805 - INFO - Batch 7: Inserted 30054 rows (Total: 211129)
+2025-12-09 20:09:52,266 - INFO - Batch 8: Inserted 30390 rows (Total: 241519)
+2025-12-09 20:09:56,525 - INFO - Batch 9: Inserted 30286 rows (Total: 271805)
+2025-12-09 20:10:00,805 - INFO - Batch 10: Inserted 30447 rows (Total: 302252)
+2025-12-09 20:10:04,930 - INFO - Batch 11: Inserted 30485 rows (Total: 332737)
+2025-12-09 20:10:09,281 - INFO - Batch 12: Inserted 30458 rows (Total: 363195)
+2025-12-09 20:10:13,574 - INFO - Batch 13: Inserted 30448 rows (Total: 393643)
+2025-12-09 20:10:17,953 - INFO - Batch 14: Inserted 30535 rows (Total: 424178)
+2025-12-09 20:10:22,261 - INFO - Batch 15: Inserted 30415 rows (Total: 454593)
+2025-12-09 20:10:26,517 - INFO - Batch 16: Inserted 30498 rows (Total: 485091)
+2025-12-09 20:10:31,075 - INFO - Batch 17: Inserted 30060 rows (Total: 515151)
+2025-12-09 20:10:35,193 - INFO - Batch 18: Inserted 30012 rows (Total: 545163)
+2025-12-09 20:10:39,358 - INFO - Batch 19: Inserted 29597 rows (Total: 574760)
+2025-12-09 20:10:43,524 - INFO - Batch 20: Inserted 29809 rows (Total: 604569)
+2025-12-09 20:10:47,892 - INFO - Batch 21: Inserted 30082 rows (Total: 634651)
+2025-12-09 20:10:52,060 - INFO - Batch 22: Inserted 30081 rows (Total: 664732)
+2025-12-09 20:10:56,094 - INFO - Batch 23: Inserted 30001 rows (Total: 694733)
+2025-12-09 20:11:00,158 - INFO - Batch 24: Inserted 30419 rows (Total: 725152)
+2025-12-09 20:11:04,175 - INFO - Batch 25: Inserted 30145 rows (Total: 755297)
+2025-12-09 20:11:08,332 - INFO - Batch 26: Inserted 30473 rows (Total: 785770)
+2025-12-09 20:11:12,513 - INFO - Batch 27: Inserted 30267 rows (Total: 816037)
+2025-12-09 20:11:16,857 - INFO - Batch 28: Inserted 30140 rows (Total: 846177)
+2025-12-09 20:11:21,139 - INFO - Batch 29: Inserted 30527 rows (Total: 876704)
+2025-12-09 20:11:25,374 - INFO - Batch 30: Inserted 30084 rows (Total: 906788)
+2025-12-09 20:11:29,485 - INFO - Batch 31: Inserted 30173 rows (Total: 936961)
+2025-12-09 20:11:33,719 - INFO - Batch 32: Inserted 30565 rows (Total: 967526)
+2025-12-09 20:11:38,299 - INFO - Batch 33: Inserted 30729 rows (Total: 998255)
+2025-12-09 20:11:42,401 - INFO - Batch 34: Inserted 30754 rows (Total: 1029009)
+2025-12-09 20:11:46,561 - INFO - Batch 35: Inserted 30794 rows (Total: 1059803)
+2025-12-09 20:11:50,634 - INFO - Batch 36: Inserted 30647 rows (Total: 1090450)
+2025-12-09 20:11:54,750 - INFO - Batch 37: Inserted 30254 rows (Total: 1120704)
+2025-12-09 20:11:58,899 - INFO - Batch 38: Inserted 30585 rows (Total: 1151289)
+2025-12-09 20:12:03,099 - INFO - Batch 39: Inserted 30915 rows (Total: 1182204)
+2025-12-09 20:12:07,353 - INFO - Batch 40: Inserted 30855 rows (Total: 1213059)
+2025-12-09 20:12:11,559 - INFO - Batch 41: Inserted 30681 rows (Total: 1243740)
+2025-12-09 20:12:15,805 - INFO - Batch 42: Inserted 30785 rows (Total: 1274525)
+2025-12-09 20:12:19,906 - INFO - Batch 43: Inserted 30724 rows (Total: 1305249)
+2025-12-09 20:12:23,961 - INFO - Batch 44: Inserted 30679 rows (Total: 1335928)
+2025-12-09 20:12:28,062 - INFO - Batch 45: Inserted 30770 rows (Total: 1366698)
+2025-12-09 20:12:32,203 - INFO - Batch 46: Inserted 30983 rows (Total: 1397681)
+2025-12-09 20:12:36,442 - INFO - Batch 47: Inserted 30772 rows (Total: 1428453)
+2025-12-09 20:12:40,421 - INFO - Batch 48: Inserted 30760 rows (Total: 1459213)
+2025-12-09 20:12:44,981 - INFO - Batch 49: Inserted 30907 rows (Total: 1490120)
+2025-12-09 20:12:48,984 - INFO - Batch 50: Inserted 30960 rows (Total: 1521080)
+2025-12-09 20:12:53,023 - INFO - Batch 51: Inserted 30757 rows (Total: 1551837)
+2025-12-09 20:12:57,300 - INFO - Batch 52: Inserted 30808 rows (Total: 1582645)
+2025-12-09 20:13:01,333 - INFO - Batch 53: Inserted 30958 rows (Total: 1613603)
+2025-12-09 20:13:05,298 - INFO - Batch 54: Inserted 30929 rows (Total: 1644532)
+2025-12-09 20:13:09,431 - INFO - Batch 55: Inserted 30851 rows (Total: 1675383)
+2025-12-09 20:13:13,551 - INFO - Batch 56: Inserted 30910 rows (Total: 1706293)
+2025-12-09 20:13:17,703 - INFO - Batch 57: Inserted 30820 rows (Total: 1737113)
+2025-12-09 20:13:21,915 - INFO - Batch 58: Inserted 30928 rows (Total: 1768041)
+2025-12-09 20:13:26,246 - INFO - Batch 59: Inserted 30946 rows (Total: 1798987)
+2025-12-09 20:13:30,644 - INFO - Batch 60: Inserted 31059 rows (Total: 1830046)
+2025-12-09 20:13:35,030 - INFO - Batch 61: Inserted 31022 rows (Total: 1861068)
+2025-12-09 20:13:39,428 - INFO - Batch 62: Inserted 30960 rows (Total: 1892028)
+2025-12-09 20:13:43,705 - INFO - Batch 63: Inserted 31178 rows (Total: 1923206)
+2025-12-09 20:13:48,021 - INFO - Batch 64: Inserted 31071 rows (Total: 1954277)
+2025-12-09 20:13:52,648 - INFO - Batch 65: Inserted 31051 rows (Total: 1985328)
+2025-12-09 20:13:57,155 - INFO - Batch 66: Inserted 31019 rows (Total: 2016347)
+2025-12-09 20:14:01,151 - INFO - Batch 67: Inserted 31066 rows (Total: 2047413)
+2025-12-09 20:14:05,138 - INFO - Batch 68: Inserted 31104 rows (Total: 2078517)
+2025-12-09 20:14:09,512 - INFO - Batch 69: Inserted 31095 rows (Total: 2109612)
+2025-12-09 20:14:14,696 - INFO - Batch 70: Inserted 31194 rows (Total: 2140806)
+2025-12-09 20:14:18,984 - INFO - Batch 71: Inserted 31253 rows (Total: 2172059)
+2025-12-09 20:14:23,141 - INFO - Batch 72: Inserted 31035 rows (Total: 2203094)
+2025-12-09 20:14:27,367 - INFO - Batch 73: Inserted 30914 rows (Total: 2234008)
+2025-12-09 20:14:31,631 - INFO - Batch 74: Inserted 30875 rows (Total: 2264883)
+2025-12-09 20:14:35,888 - INFO - Batch 75: Inserted 30651 rows (Total: 2295534)
+2025-12-09 20:14:40,256 - INFO - Batch 76: Inserted 30705 rows (Total: 2326239)
+2025-12-09 20:14:44,479 - INFO - Batch 77: Inserted 30510 rows (Total: 2356749)
+2025-12-09 20:14:48,800 - INFO - Batch 78: Inserted 30429 rows (Total: 2387178)
+2025-12-09 20:14:53,113 - INFO - Batch 79: Inserted 30500 rows (Total: 2417678)
+2025-12-09 20:14:57,596 - INFO - Batch 80: Inserted 30554 rows (Total: 2448232)
+2025-12-09 20:15:02,452 - INFO - Batch 81: Inserted 30578 rows (Total: 2478810)
+2025-12-09 20:15:06,722 - INFO - Batch 82: Inserted 30477 rows (Total: 2509287)
+2025-12-09 20:15:10,726 - INFO - Batch 83: Inserted 30454 rows (Total: 2539741)
+2025-12-09 20:15:14,966 - INFO - Batch 84: Inserted 30608 rows (Total: 2570349)
+2025-12-09 20:15:19,501 - INFO - Batch 85: Inserted 30716 rows (Total: 2601065)
+2025-12-09 20:15:24,039 - INFO - Batch 86: Inserted 30816 rows (Total: 2631881)
+2025-12-09 20:15:28,339 - INFO - Batch 87: Inserted 30849 rows (Total: 2662730)
+2025-12-09 20:15:32,598 - INFO - Batch 88: Inserted 30960 rows (Total: 2693690)
+2025-12-09 20:15:37,131 - INFO - Batch 89: Inserted 31106 rows (Total: 2724796)
+2025-12-09 20:15:41,313 - INFO - Batch 90: Inserted 31070 rows (Total: 2755866)
+2025-12-09 20:15:45,608 - INFO - Batch 91: Inserted 30977 rows (Total: 2786843)
+2025-12-09 20:15:49,841 - INFO - Batch 92: Inserted 30892 rows (Total: 2817735)
+2025-12-09 20:15:54,186 - INFO - Batch 93: Inserted 30792 rows (Total: 2848527)
+2025-12-09 20:15:58,518 - INFO - Batch 94: Inserted 30751 rows (Total: 2879278)
+2025-12-09 20:16:02,761 - INFO - Batch 95: Inserted 30835 rows (Total: 2910113)
+2025-12-09 20:16:06,920 - INFO - Batch 96: Inserted 30873 rows (Total: 2940986)
+2025-12-09 20:16:11,604 - INFO - Batch 97: Inserted 30967 rows (Total: 2971953)
+2025-12-09 20:16:15,988 - INFO - Batch 98: Inserted 31060 rows (Total: 3003013)
+2025-12-09 20:16:20,170 - INFO - Batch 99: Inserted 30991 rows (Total: 3034004)
+2025-12-09 20:16:24,406 - INFO - Batch 100: Inserted 30924 rows (Total: 3064928)
+2025-12-09 20:16:28,548 - INFO - Batch 101: Inserted 31153 rows (Total: 3096081)
+2025-12-09 20:16:32,704 - INFO - Batch 102: Inserted 30915 rows (Total: 3126996)
+2025-12-09 20:16:36,787 - INFO - Batch 103: Inserted 30939 rows (Total: 3157935)
+2025-12-09 20:16:41,027 - INFO - Batch 104: Inserted 31073 rows (Total: 3189008)
+2025-12-09 20:16:45,375 - INFO - Batch 105: Inserted 31089 rows (Total: 3220097)
+2025-12-09 20:16:49,605 - INFO - Batch 106: Inserted 31147 rows (Total: 3251244)
+2025-12-09 20:16:53,706 - INFO - Batch 107: Inserted 31107 rows (Total: 3282351)
+2025-12-09 20:16:57,968 - INFO - Batch 108: Inserted 30907 rows (Total: 3313258)
+2025-12-09 20:17:02,133 - INFO - Batch 109: Inserted 30927 rows (Total: 3344185)
+2025-12-09 20:17:06,510 - INFO - Batch 110: Inserted 31020 rows (Total: 3375205)
+2025-12-09 20:17:10,669 - INFO - Batch 111: Inserted 31019 rows (Total: 3406224)
+2025-12-09 20:17:14,873 - INFO - Batch 112: Inserted 31057 rows (Total: 3437281)
+2025-12-09 20:17:19,687 - INFO - Batch 113: Inserted 31106 rows (Total: 3468387)
+2025-12-09 20:17:24,127 - INFO - Batch 114: Inserted 31230 rows (Total: 3499617)
+2025-12-09 20:17:28,571 - INFO - Batch 115: Inserted 31662 rows (Total: 3531279)
+2025-12-09 20:17:33,070 - INFO - Batch 116: Inserted 31419 rows (Total: 3562698)
+2025-12-09 20:17:37,554 - INFO - Batch 117: Inserted 31220 rows (Total: 3593918)
+2025-12-09 20:17:42,118 - INFO - Batch 118: Inserted 31170 rows (Total: 3625088)
+2025-12-09 20:17:46,441 - INFO - Batch 119: Inserted 31054 rows (Total: 3656142)
+2025-12-09 20:17:50,854 - INFO - Batch 120: Inserted 31021 rows (Total: 3687163)
+2025-12-09 20:17:55,168 - INFO - Batch 121: Inserted 31144 rows (Total: 3718307)
+2025-12-09 20:17:59,882 - INFO - Batch 122: Inserted 31517 rows (Total: 3749824)
+2025-12-09 20:18:04,327 - INFO - Batch 123: Inserted 31452 rows (Total: 3781276)
+2025-12-09 20:18:08,748 - INFO - Batch 124: Inserted 31348 rows (Total: 3812624)
+2025-12-09 20:18:13,220 - INFO - Batch 125: Inserted 31326 rows (Total: 3843950)
+2025-12-09 20:18:17,665 - INFO - Batch 126: Inserted 31174 rows (Total: 3875124)
+2025-12-09 20:18:21,938 - INFO - Batch 127: Inserted 31248 rows (Total: 3906372)
+2025-12-09 20:18:26,281 - INFO - Batch 128: Inserted 31207 rows (Total: 3937579)
+2025-12-09 20:18:30,997 - INFO - Batch 129: Inserted 31130 rows (Total: 3968709)
+2025-12-09 20:18:35,246 - INFO - Batch 130: Inserted 31118 rows (Total: 3999827)
+2025-12-09 20:18:39,643 - INFO - Batch 131: Inserted 31170 rows (Total: 4030997)
+2025-12-09 20:18:43,926 - INFO - Batch 132: Inserted 31216 rows (Total: 4062213)
+2025-12-09 20:18:48,310 - INFO - Batch 133: Inserted 31359 rows (Total: 4093572)
+2025-12-09 20:18:52,703 - INFO - Batch 134: Inserted 31358 rows (Total: 4124930)
+2025-12-09 20:18:57,079 - INFO - Batch 135: Inserted 31144 rows (Total: 4156074)
+2025-12-09 20:19:01,417 - INFO - Batch 136: Inserted 31217 rows (Total: 4187291)
+2025-12-09 20:19:05,715 - INFO - Batch 137: Inserted 31312 rows (Total: 4218603)
+2025-12-09 20:19:10,179 - INFO - Batch 138: Inserted 31224 rows (Total: 4249827)
+2025-12-09 20:19:14,374 - INFO - Batch 139: Inserted 31208 rows (Total: 4281035)
+2025-12-09 20:19:18,465 - INFO - Batch 140: Inserted 31333 rows (Total: 4312368)
+2025-12-09 20:19:22,854 - INFO - Batch 141: Inserted 31346 rows (Total: 4343714)
+2025-12-09 20:19:27,585 - INFO - Batch 142: Inserted 31533 rows (Total: 4375247)
+2025-12-09 20:19:32,489 - INFO - Batch 143: Inserted 31536 rows (Total: 4406783)
+2025-12-09 20:19:37,395 - INFO - Batch 144: Inserted 31282 rows (Total: 4438065)
+2025-12-09 20:19:42,189 - INFO - Batch 145: Inserted 31257 rows (Total: 4469322)
+2025-12-09 20:19:46,581 - INFO - Batch 146: Inserted 31363 rows (Total: 4500685)
+2025-12-09 20:19:50,946 - INFO - Batch 147: Inserted 31195 rows (Total: 4531880)
+2025-12-09 20:19:55,430 - INFO - Batch 148: Inserted 31187 rows (Total: 4563067)
+2025-12-09 20:19:59,975 - INFO - Batch 149: Inserted 31164 rows (Total: 4594231)
+2025-12-09 20:20:04,474 - INFO - Batch 150: Inserted 31234 rows (Total: 4625465)
+2025-12-09 20:20:08,815 - INFO - Batch 151: Inserted 31271 rows (Total: 4656736)
+2025-12-09 20:20:13,169 - INFO - Batch 152: Inserted 31504 rows (Total: 4688240)
+2025-12-09 20:20:17,684 - INFO - Batch 153: Inserted 31396 rows (Total: 4719636)
+2025-12-09 20:20:22,104 - INFO - Batch 154: Inserted 31347 rows (Total: 4750983)
+2025-12-09 20:20:26,460 - INFO - Batch 155: Inserted 31289 rows (Total: 4782272)
+2025-12-09 20:20:30,742 - INFO - Batch 156: Inserted 31332 rows (Total: 4813604)
+2025-12-09 20:20:35,104 - INFO - Batch 157: Inserted 31342 rows (Total: 4844946)
+2025-12-09 20:20:39,464 - INFO - Batch 158: Inserted 31255 rows (Total: 4876201)
+2025-12-09 20:20:43,757 - INFO - Batch 159: Inserted 31340 rows (Total: 4907541)
+2025-12-09 20:20:48,167 - INFO - Batch 160: Inserted 31499 rows (Total: 4939040)
+2025-12-09 20:20:53,011 - INFO - Batch 161: Inserted 31572 rows (Total: 4970612)
+2025-12-09 20:20:57,417 - INFO - Batch 162: Inserted 31523 rows (Total: 5002135)
+2025-12-09 20:21:01,751 - INFO - Batch 163: Inserted 31503 rows (Total: 5033638)
+2025-12-09 20:21:06,025 - INFO - Batch 164: Inserted 31269 rows (Total: 5064907)
+2025-12-09 20:21:10,341 - INFO - Batch 165: Inserted 31468 rows (Total: 5096375)
+2025-12-09 20:21:14,633 - INFO - Batch 166: Inserted 31385 rows (Total: 5127760)
+2025-12-09 20:21:18,958 - INFO - Batch 167: Inserted 31327 rows (Total: 5159087)
+2025-12-09 20:21:23,367 - INFO - Batch 168: Inserted 31410 rows (Total: 5190497)
+2025-12-09 20:21:27,716 - INFO - Batch 169: Inserted 31408 rows (Total: 5221905)
+2025-12-09 20:21:32,069 - INFO - Batch 170: Inserted 31571 rows (Total: 5253476)
+2025-12-09 20:21:36,392 - INFO - Batch 171: Inserted 31480 rows (Total: 5284956)
+2025-12-09 20:21:40,707 - INFO - Batch 172: Inserted 31277 rows (Total: 5316233)
+2025-12-09 20:21:45,062 - INFO - Batch 173: Inserted 31506 rows (Total: 5347739)
+2025-12-09 20:21:49,376 - INFO - Batch 174: Inserted 31546 rows (Total: 5379285)
+2025-12-09 20:21:53,685 - INFO - Batch 175: Inserted 31575 rows (Total: 5410860)
+2025-12-09 20:21:58,058 - INFO - Batch 176: Inserted 31655 rows (Total: 5442515)
+2025-12-09 20:22:02,882 - INFO - Batch 177: Inserted 31663 rows (Total: 5474178)
+2025-12-09 20:22:07,212 - INFO - Batch 178: Inserted 31973 rows (Total: 5506151)
+2025-12-09 20:22:11,648 - INFO - Batch 179: Inserted 31752 rows (Total: 5537903)
+2025-12-09 20:22:15,988 - INFO - Batch 180: Inserted 31667 rows (Total: 5569570)
+2025-12-09 20:22:20,312 - INFO - Batch 181: Inserted 31676 rows (Total: 5601246)
+2025-12-09 20:22:24,657 - INFO - Batch 182: Inserted 31750 rows (Total: 5632996)
+2025-12-09 20:22:28,963 - INFO - Batch 183: Inserted 31745 rows (Total: 5664741)
+2025-12-09 20:22:33,500 - INFO - Batch 184: Inserted 31889 rows (Total: 5696630)
+2025-12-09 20:22:37,955 - INFO - Batch 185: Inserted 32009 rows (Total: 5728639)
+2025-12-09 20:22:42,352 - INFO - Batch 186: Inserted 31878 rows (Total: 5760517)
+2025-12-09 20:22:46,672 - INFO - Batch 187: Inserted 31773 rows (Total: 5792290)
+2025-12-09 20:22:51,053 - INFO - Batch 188: Inserted 31840 rows (Total: 5824130)
+2025-12-09 20:22:55,281 - INFO - Batch 189: Inserted 31808 rows (Total: 5855938)
+2025-12-09 20:22:59,551 - INFO - Batch 190: Inserted 31768 rows (Total: 5887706)
+2025-12-09 20:23:03,827 - INFO - Batch 191: Inserted 31754 rows (Total: 5919460)
+2025-12-09 20:23:08,242 - INFO - Batch 192: Inserted 31762 rows (Total: 5951222)
+2025-12-09 20:23:13,128 - INFO - Batch 193: Inserted 31754 rows (Total: 5982976)
+2025-12-09 20:23:17,492 - INFO - Batch 194: Inserted 31694 rows (Total: 6014670)
+2025-12-09 20:23:21,807 - INFO - Batch 195: Inserted 31825 rows (Total: 6046495)
+2025-12-09 20:23:26,228 - INFO - Batch 196: Inserted 31914 rows (Total: 6078409)
+2025-12-09 20:23:30,400 - INFO - Batch 197: Inserted 31913 rows (Total: 6110322)
+2025-12-09 20:23:34,892 - INFO - Batch 198: Inserted 32006 rows (Total: 6142328)
+2025-12-09 20:23:39,244 - INFO - Batch 199: Inserted 31831 rows (Total: 6174159)
+2025-12-09 20:23:43,606 - INFO - Batch 200: Inserted 31760 rows (Total: 6205919)
+2025-12-09 20:23:47,873 - INFO - Batch 201: Inserted 31542 rows (Total: 6237461)
+2025-12-09 20:23:52,075 - INFO - Batch 202: Inserted 31448 rows (Total: 6268909)
+2025-12-09 20:23:56,249 - INFO - Batch 203: Inserted 31351 rows (Total: 6300260)
+2025-12-09 20:24:00,393 - INFO - Batch 204: Inserted 31542 rows (Total: 6331802)
+2025-12-09 20:24:04,535 - INFO - Batch 205: Inserted 31680 rows (Total: 6363482)
+2025-12-09 20:24:08,628 - INFO - Batch 206: Inserted 31277 rows (Total: 6394759)
+2025-12-09 20:24:12,760 - INFO - Batch 207: Inserted 31282 rows (Total: 6426041)
+2025-12-09 20:24:16,880 - INFO - Batch 208: Inserted 31290 rows (Total: 6457331)
+2025-12-09 20:24:21,530 - INFO - Batch 209: Inserted 31438 rows (Total: 6488769)
+2025-12-09 20:24:25,689 - INFO - Batch 210: Inserted 31540 rows (Total: 6520309)
+2025-12-09 20:24:29,856 - INFO - Batch 211: Inserted 31460 rows (Total: 6551769)
+2025-12-09 20:24:34,013 - INFO - Batch 212: Inserted 31504 rows (Total: 6583273)
+2025-12-09 20:24:38,435 - INFO - Batch 213: Inserted 31707 rows (Total: 6614980)
+2025-12-09 20:24:42,923 - INFO - Batch 214: Inserted 31853 rows (Total: 6646833)
+2025-12-09 20:24:47,236 - INFO - Batch 215: Inserted 31659 rows (Total: 6678492)
+2025-12-09 20:24:51,564 - INFO - Batch 216: Inserted 31500 rows (Total: 6709992)
+2025-12-09 20:24:55,916 - INFO - Batch 217: Inserted 31523 rows (Total: 6741515)
+2025-12-09 20:25:00,280 - INFO - Batch 218: Inserted 31565 rows (Total: 6773080)
+2025-12-09 20:25:04,613 - INFO - Batch 219: Inserted 31854 rows (Total: 6804934)
+2025-12-09 20:25:08,942 - INFO - Batch 220: Inserted 31599 rows (Total: 6836533)
+2025-12-09 20:25:13,269 - INFO - Batch 221: Inserted 31483 rows (Total: 6868016)
+2025-12-09 20:25:17,609 - INFO - Batch 222: Inserted 31409 rows (Total: 6899425)
+2025-12-09 20:25:21,972 - INFO - Batch 223: Inserted 31492 rows (Total: 6930917)
+2025-12-09 20:25:26,252 - INFO - Batch 224: Inserted 31469 rows (Total: 6962386)
+2025-12-09 20:25:31,027 - INFO - Batch 225: Inserted 31522 rows (Total: 6993908)
+2025-12-09 20:25:35,342 - INFO - Batch 226: Inserted 31571 rows (Total: 7025479)
+2025-12-09 20:25:39,591 - INFO - Batch 227: Inserted 31570 rows (Total: 7057049)
+2025-12-09 20:25:43,863 - INFO - Batch 228: Inserted 31486 rows (Total: 7088535)
+2025-12-09 20:25:48,208 - INFO - Batch 229: Inserted 31428 rows (Total: 7119963)
+2025-12-09 20:25:52,559 - INFO - Batch 230: Inserted 31377 rows (Total: 7151340)
+2025-12-09 20:25:56,903 - INFO - Batch 231: Inserted 31468 rows (Total: 7182808)
+2025-12-09 20:26:01,238 - INFO - Batch 232: Inserted 31421 rows (Total: 7214229)
+2025-12-09 20:26:05,646 - INFO - Batch 233: Inserted 31791 rows (Total: 7246020)
+2025-12-09 20:26:10,170 - INFO - Batch 234: Inserted 32053 rows (Total: 7278073)
+2025-12-09 20:26:14,431 - INFO - Batch 235: Inserted 31737 rows (Total: 7309810)
+2025-12-09 20:26:18,502 - INFO - Batch 236: Inserted 31598 rows (Total: 7341408)
+2025-12-09 20:26:22,435 - INFO - Batch 237: Inserted 31696 rows (Total: 7373104)
+2025-12-09 20:26:26,704 - INFO - Batch 238: Inserted 31723 rows (Total: 7404827)
+2025-12-09 20:26:31,413 - INFO - Batch 239: Inserted 31700 rows (Total: 7436527)
+2025-12-09 20:26:36,086 - INFO - Batch 240: Inserted 31687 rows (Total: 7468214)
+2025-12-09 20:26:41,000 - INFO - Batch 241: Inserted 31737 rows (Total: 7499951)
+2025-12-09 20:26:45,416 - INFO - Batch 242: Inserted 31651 rows (Total: 7531602)
+2025-12-09 20:26:49,968 - INFO - Batch 243: Inserted 31562 rows (Total: 7563164)
+2025-12-09 20:26:54,397 - INFO - Batch 244: Inserted 31563 rows (Total: 7594727)
+2025-12-09 20:26:58,839 - INFO - Batch 245: Inserted 31528 rows (Total: 7626255)
+2025-12-09 20:27:03,232 - INFO - Batch 246: Inserted 31549 rows (Total: 7657804)
+2025-12-09 20:27:07,725 - INFO - Batch 247: Inserted 31544 rows (Total: 7689348)
+2025-12-09 20:27:12,264 - INFO - Batch 248: Inserted 32003 rows (Total: 7721351)
+2025-12-09 20:27:16,672 - INFO - Batch 249: Inserted 32169 rows (Total: 7753520)
+2025-12-09 20:27:21,122 - INFO - Batch 250: Inserted 31904 rows (Total: 7785424)
+2025-12-09 20:27:25,392 - INFO - Batch 251: Inserted 31820 rows (Total: 7817244)
+2025-12-09 20:27:30,028 - INFO - Batch 252: Inserted 31872 rows (Total: 7849116)
+2025-12-09 20:27:34,483 - INFO - Batch 253: Inserted 31913 rows (Total: 7881029)
+2025-12-09 20:27:38,920 - INFO - Batch 254: Inserted 31870 rows (Total: 7912899)
+2025-12-09 20:27:43,206 - INFO - Batch 255: Inserted 31829 rows (Total: 7944728)
+2025-12-09 20:27:47,741 - INFO - Batch 256: Inserted 31927 rows (Total: 7976655)
+2025-12-09 20:27:52,564 - INFO - Batch 257: Inserted 31818 rows (Total: 8008473)
+2025-12-09 20:27:56,982 - INFO - Batch 258: Inserted 31731 rows (Total: 8040204)
+2025-12-09 20:28:01,392 - INFO - Batch 259: Inserted 31686 rows (Total: 8071890)
+2025-12-09 20:28:05,791 - INFO - Batch 260: Inserted 31625 rows (Total: 8103515)
+2025-12-09 20:28:10,132 - INFO - Batch 261: Inserted 31717 rows (Total: 8135232)
+2025-12-09 20:28:14,501 - INFO - Batch 262: Inserted 31570 rows (Total: 8166802)
+2025-12-09 20:28:18,852 - INFO - Batch 263: Inserted 31580 rows (Total: 8198382)
+2025-12-09 20:28:23,318 - INFO - Batch 264: Inserted 31744 rows (Total: 8230126)
+2025-12-09 20:28:27,911 - INFO - Batch 265: Inserted 32279 rows (Total: 8262405)
+2025-12-09 20:28:32,402 - INFO - Batch 266: Inserted 32042 rows (Total: 8294447)
+2025-12-09 20:28:36,775 - INFO - Batch 267: Inserted 31809 rows (Total: 8326256)
+2025-12-09 20:28:41,200 - INFO - Batch 268: Inserted 31831 rows (Total: 8358087)
+2025-12-09 20:28:45,696 - INFO - Batch 269: Inserted 31902 rows (Total: 8389989)
+2025-12-09 20:28:50,213 - INFO - Batch 270: Inserted 31948 rows (Total: 8421937)
+2025-12-09 20:28:54,696 - INFO - Batch 271: Inserted 31850 rows (Total: 8453787)
+2025-12-09 20:28:59,094 - INFO - Batch 272: Inserted 31891 rows (Total: 8485678)
+2025-12-09 20:29:03,669 - INFO - Batch 273: Inserted 31964 rows (Total: 8517642)
+2025-12-09 20:29:07,943 - INFO - Batch 274: Inserted 31896 rows (Total: 8549538)
+2025-12-09 20:29:12,049 - INFO - Batch 275: Inserted 31806 rows (Total: 8581344)
+2025-12-09 20:29:16,191 - INFO - Batch 276: Inserted 31764 rows (Total: 8613108)
+2025-12-09 20:29:20,374 - INFO - Batch 277: Inserted 31776 rows (Total: 8644884)
+2025-12-09 20:29:24,538 - INFO - Batch 278: Inserted 31797 rows (Total: 8676681)
+2025-12-09 20:29:28,857 - INFO - Batch 279: Inserted 31859 rows (Total: 8708540)
+2025-12-09 20:29:33,317 - INFO - Batch 280: Inserted 31934 rows (Total: 8740474)
+2025-12-09 20:29:37,731 - INFO - Batch 281: Inserted 32044 rows (Total: 8772518)
+2025-12-09 20:29:42,064 - INFO - Batch 282: Inserted 32061 rows (Total: 8804579)
+2025-12-09 20:29:46,495 - INFO - Batch 283: Inserted 32442 rows (Total: 8837021)
+2025-12-09 20:29:49,419 - INFO - Batch 284: Inserted 21504 rows (Total: 8858525)
+2025-12-09 20:29:49,449 - INFO - Completed: Inserted 8858525 total rows into 'sample_data'
+2025-12-09 20:29:49,492 - INFO - Loaded sample_clean.csv into PostgreSQL table 'sample_data'
+2025-12-09 20:29:49,493 - INFO - Cleaned up temporary file: /var/folders/hl/jb8ttjmj09b7wcl1t9q8d3l80000gn/T/tmp1vtwu6wh.csv
+2025-12-09 20:29:49,493 - INFO - Transfer to PostgreSQL completed!
+2025-12-09 20:29:49,507 - INFO - [Stage 2/3] Completed
+
+2025-12-09 20:29:49,508 - INFO - [Stage 3/3] Postgres to Gold
+2025-12-09 20:29:49,508 - INFO - ------------------------------------------------------------
+2025-12-09 20:29:49,533 - INFO - Bucket 'gold' already exists
+2025-12-09 20:29:49,675 - INFO - Reading data from PostgreSQL table 'sample_data'
+2025-12-09 20:35:43,377 - INFO - ============================================================
+2025-12-09 20:35:43,378 - INFO - Starting ETL Pipeline
+2025-12-09 20:35:43,378 - INFO - ============================================================
+2025-12-09 20:35:43,378 - INFO - 
+[Stage 1/3] Raw to Clean
+2025-12-09 20:35:43,378 - INFO - ------------------------------------------------------------
+2025-12-09 20:35:43,476 - INFO - Bucket 'raw' already exists
+2025-12-09 20:35:43,478 - INFO - Bucket 'clean' already exists
+2025-12-09 20:35:43,486 - INFO - Processing: npidata_pfile_20050523-20250413.csv
+2025-12-09 20:35:43,486 - INFO - Downloading npidata_pfile_20050523-20250413.csv to temporary file...
+2025-12-09 20:36:28,411 - INFO - Scanning CSV with lazy evaluation...
+2025-12-09 20:36:28,646 - INFO - Collecting and processing data with streaming...
+2025-12-09 20:37:51,101 - INFO - Uploaded: sample_clean.csv
+2025-12-09 20:37:51,267 - INFO - Transfer completed!🚚
+2025-12-09 20:37:51,274 - INFO - [Stage 1/3] Completed
+
+2025-12-09 20:37:51,274 - INFO - [Stage 2/3] Clean to Postgres
+2025-12-09 20:37:51,274 - INFO - ------------------------------------------------------------
+2025-12-09 20:37:51,436 - INFO - Processing: sample_clean.csv
+2025-12-09 20:37:51,437 - INFO - Downloading sample_clean.csv to temporary file: /var/folders/hl/jb8ttjmj09b7wcl1t9q8d3l80000gn/T/tmp92pj59du.csv
+2025-12-09 20:38:09,751 - INFO - Table 'sample_data' created successfully
+2025-12-09 20:38:09,751 - INFO - Starting batched insert with batch_size=50000
+2025-12-09 20:38:14,533 - INFO - Batch 1: Inserted 29967 rows (Total: 29967)
+2025-12-09 20:38:18,993 - INFO - Batch 2: Inserted 30085 rows (Total: 60052)
+2025-12-09 20:38:23,383 - INFO - Batch 3: Inserted 30134 rows (Total: 90186)
+2025-12-09 20:38:27,874 - INFO - Batch 4: Inserted 30301 rows (Total: 120487)
+2025-12-09 20:38:32,350 - INFO - Batch 5: Inserted 30213 rows (Total: 150700)
+2025-12-09 20:38:36,729 - INFO - Batch 6: Inserted 30375 rows (Total: 181075)
+2025-12-09 20:38:40,920 - INFO - Batch 7: Inserted 30054 rows (Total: 211129)
+2025-12-09 20:38:45,297 - INFO - Batch 8: Inserted 30390 rows (Total: 241519)
+2025-12-09 20:38:49,569 - INFO - Batch 9: Inserted 30286 rows (Total: 271805)
+2025-12-09 20:38:53,798 - INFO - Batch 10: Inserted 30447 rows (Total: 302252)
+2025-12-09 20:38:58,171 - INFO - Batch 11: Inserted 30485 rows (Total: 332737)
+2025-12-09 20:39:02,343 - INFO - Batch 12: Inserted 30458 rows (Total: 363195)
+2025-12-09 20:39:06,586 - INFO - Batch 13: Inserted 30448 rows (Total: 393643)
+2025-12-09 20:39:10,886 - INFO - Batch 14: Inserted 30535 rows (Total: 424178)
+2025-12-09 20:39:15,350 - INFO - Batch 15: Inserted 30415 rows (Total: 454593)
+2025-12-09 20:39:19,722 - INFO - Batch 16: Inserted 30498 rows (Total: 485091)
+2025-12-09 20:39:24,373 - INFO - Batch 17: Inserted 30060 rows (Total: 515151)
+2025-12-09 20:39:28,761 - INFO - Batch 18: Inserted 30012 rows (Total: 545163)
+2025-12-09 20:39:33,056 - INFO - Batch 19: Inserted 29597 rows (Total: 574760)
+2025-12-09 20:39:37,417 - INFO - Batch 20: Inserted 29809 rows (Total: 604569)
+2025-12-09 20:39:41,783 - INFO - Batch 21: Inserted 30082 rows (Total: 634651)
+2025-12-09 20:39:46,141 - INFO - Batch 22: Inserted 30081 rows (Total: 664732)
+2025-12-09 20:39:50,358 - INFO - Batch 23: Inserted 30001 rows (Total: 694733)
+2025-12-09 20:39:54,671 - INFO - Batch 24: Inserted 30419 rows (Total: 725152)
+2025-12-09 20:39:58,875 - INFO - Batch 25: Inserted 30145 rows (Total: 755297)
+2025-12-09 20:40:03,165 - INFO - Batch 26: Inserted 30473 rows (Total: 785770)
+2025-12-09 20:40:07,514 - INFO - Batch 27: Inserted 30267 rows (Total: 816037)
+2025-12-09 20:40:11,831 - INFO - Batch 28: Inserted 30140 rows (Total: 846177)
+2025-12-09 20:40:16,116 - INFO - Batch 29: Inserted 30527 rows (Total: 876704)
+2025-12-09 20:40:20,431 - INFO - Batch 30: Inserted 30084 rows (Total: 906788)
+2025-12-09 20:40:24,607 - INFO - Batch 31: Inserted 30173 rows (Total: 936961)
+2025-12-09 20:40:28,788 - INFO - Batch 32: Inserted 30565 rows (Total: 967526)
+2025-12-09 20:40:33,461 - INFO - Batch 33: Inserted 30729 rows (Total: 998255)
+2025-12-09 20:40:37,696 - INFO - Batch 34: Inserted 30754 rows (Total: 1029009)
+2025-12-09 20:40:41,784 - INFO - Batch 35: Inserted 30794 rows (Total: 1059803)
+2025-12-09 20:40:45,893 - INFO - Batch 36: Inserted 30647 rows (Total: 1090450)
+2025-12-09 20:40:50,014 - INFO - Batch 37: Inserted 30254 rows (Total: 1120704)
+2025-12-09 20:40:54,109 - INFO - Batch 38: Inserted 30585 rows (Total: 1151289)
+2025-12-09 20:40:58,246 - INFO - Batch 39: Inserted 30915 rows (Total: 1182204)
+2025-12-09 20:41:02,469 - INFO - Batch 40: Inserted 30855 rows (Total: 1213059)
+2025-12-09 20:41:06,656 - INFO - Batch 41: Inserted 30681 rows (Total: 1243740)
+2025-12-09 20:41:10,929 - INFO - Batch 42: Inserted 30785 rows (Total: 1274525)
+2025-12-09 20:41:15,086 - INFO - Batch 43: Inserted 30724 rows (Total: 1305249)
+2025-12-09 20:41:19,292 - INFO - Batch 44: Inserted 30679 rows (Total: 1335928)
+2025-12-09 20:41:23,472 - INFO - Batch 45: Inserted 30770 rows (Total: 1366698)
+2025-12-09 20:41:27,779 - INFO - Batch 46: Inserted 30983 rows (Total: 1397681)
+2025-12-09 20:41:31,959 - INFO - Batch 47: Inserted 30772 rows (Total: 1428453)
+2025-12-09 20:41:36,155 - INFO - Batch 48: Inserted 30760 rows (Total: 1459213)
+2025-12-09 20:41:40,993 - INFO - Batch 49: Inserted 30907 rows (Total: 1490120)
+2025-12-09 20:41:45,426 - INFO - Batch 50: Inserted 30960 rows (Total: 1521080)
+2025-12-09 20:41:49,895 - INFO - Batch 51: Inserted 30757 rows (Total: 1551837)
+2025-12-09 20:41:54,189 - INFO - Batch 52: Inserted 30808 rows (Total: 1582645)
+2025-12-09 20:41:58,596 - INFO - Batch 53: Inserted 30958 rows (Total: 1613603)
+2025-12-09 20:42:02,951 - INFO - Batch 54: Inserted 30929 rows (Total: 1644532)
+2025-12-09 20:42:07,387 - INFO - Batch 55: Inserted 30851 rows (Total: 1675383)
+2025-12-09 20:42:11,860 - INFO - Batch 56: Inserted 30910 rows (Total: 1706293)
+2025-12-09 20:42:16,296 - INFO - Batch 57: Inserted 30820 rows (Total: 1737113)
+2025-12-09 20:42:20,618 - INFO - Batch 58: Inserted 30928 rows (Total: 1768041)
+2025-12-09 20:42:24,936 - INFO - Batch 59: Inserted 30946 rows (Total: 1798987)
+2025-12-09 20:42:29,200 - INFO - Batch 60: Inserted 31059 rows (Total: 1830046)
+2025-12-09 20:42:33,577 - INFO - Batch 61: Inserted 31022 rows (Total: 1861068)
+2025-12-09 20:42:37,948 - INFO - Batch 62: Inserted 30960 rows (Total: 1892028)
+2025-12-09 20:42:42,288 - INFO - Batch 63: Inserted 31178 rows (Total: 1923206)
+2025-12-09 20:42:46,776 - INFO - Batch 64: Inserted 31071 rows (Total: 1954277)
+2025-12-09 20:42:51,604 - INFO - Batch 65: Inserted 31051 rows (Total: 1985328)
+2025-12-09 20:42:56,114 - INFO - Batch 66: Inserted 31019 rows (Total: 2016347)
+2025-12-09 20:43:00,644 - INFO - Batch 67: Inserted 31066 rows (Total: 2047413)
+2025-12-09 20:43:05,214 - INFO - Batch 68: Inserted 31104 rows (Total: 2078517)
+2025-12-09 20:43:09,557 - INFO - Batch 69: Inserted 31095 rows (Total: 2109612)
+2025-12-09 20:43:13,889 - INFO - Batch 70: Inserted 31194 rows (Total: 2140806)
+2025-12-09 20:43:18,409 - INFO - Batch 71: Inserted 31253 rows (Total: 2172059)
+2025-12-09 20:43:23,000 - INFO - Batch 72: Inserted 31035 rows (Total: 2203094)
+2025-12-09 20:43:27,355 - INFO - Batch 73: Inserted 30914 rows (Total: 2234008)
+2025-12-09 20:43:31,718 - INFO - Batch 74: Inserted 30875 rows (Total: 2264883)
+2025-12-09 20:43:36,226 - INFO - Batch 75: Inserted 30651 rows (Total: 2295534)
+2025-12-09 20:43:40,529 - INFO - Batch 76: Inserted 30705 rows (Total: 2326239)
+2025-12-09 20:43:44,935 - INFO - Batch 77: Inserted 30510 rows (Total: 2356749)
+2025-12-09 20:43:49,167 - INFO - Batch 78: Inserted 30429 rows (Total: 2387178)
+2025-12-09 20:43:53,428 - INFO - Batch 79: Inserted 30500 rows (Total: 2417678)
+2025-12-09 20:43:57,835 - INFO - Batch 80: Inserted 30554 rows (Total: 2448232)
+2025-12-09 20:44:02,602 - INFO - Batch 81: Inserted 30578 rows (Total: 2478810)
+2025-12-09 20:44:06,842 - INFO - Batch 82: Inserted 30477 rows (Total: 2509287)
+2025-12-09 20:44:11,083 - INFO - Batch 83: Inserted 30454 rows (Total: 2539741)
+2025-12-09 20:44:15,317 - INFO - Batch 84: Inserted 30608 rows (Total: 2570349)
+2025-12-09 20:44:19,544 - INFO - Batch 85: Inserted 30716 rows (Total: 2601065)
+2025-12-09 20:44:23,798 - INFO - Batch 86: Inserted 30816 rows (Total: 2631881)
+2025-12-09 20:44:28,086 - INFO - Batch 87: Inserted 30849 rows (Total: 2662730)
+2025-12-09 20:44:32,271 - INFO - Batch 88: Inserted 30960 rows (Total: 2693690)
+2025-12-09 20:44:36,661 - INFO - Batch 89: Inserted 31106 rows (Total: 2724796)
+2025-12-09 20:44:41,090 - INFO - Batch 90: Inserted 31070 rows (Total: 2755866)
+2025-12-09 20:44:45,431 - INFO - Batch 91: Inserted 30977 rows (Total: 2786843)
+2025-12-09 20:44:49,730 - INFO - Batch 92: Inserted 30892 rows (Total: 2817735)
+2025-12-09 20:44:53,930 - INFO - Batch 93: Inserted 30792 rows (Total: 2848527)
+2025-12-09 20:44:58,263 - INFO - Batch 94: Inserted 30751 rows (Total: 2879278)
+2025-12-09 20:45:02,441 - INFO - Batch 95: Inserted 30835 rows (Total: 2910113)
+2025-12-09 20:45:06,644 - INFO - Batch 96: Inserted 30873 rows (Total: 2940986)
+2025-12-09 20:45:11,294 - INFO - Batch 97: Inserted 30967 rows (Total: 2971953)
+2025-12-09 20:45:15,597 - INFO - Batch 98: Inserted 31060 rows (Total: 3003013)
+2025-12-09 20:45:19,894 - INFO - Batch 99: Inserted 30991 rows (Total: 3034004)
+2025-12-09 20:45:24,133 - INFO - Batch 100: Inserted 30924 rows (Total: 3064928)
+2025-12-09 20:45:28,394 - INFO - Batch 101: Inserted 31153 rows (Total: 3096081)
+2025-12-09 20:45:32,641 - INFO - Batch 102: Inserted 30915 rows (Total: 3126996)
+2025-12-09 20:45:36,993 - INFO - Batch 103: Inserted 30939 rows (Total: 3157935)
+2025-12-09 20:45:41,260 - INFO - Batch 104: Inserted 31073 rows (Total: 3189008)
+2025-12-09 20:45:45,592 - INFO - Batch 105: Inserted 31089 rows (Total: 3220097)
+2025-12-09 20:45:49,808 - INFO - Batch 106: Inserted 31147 rows (Total: 3251244)
+2025-12-09 20:45:54,046 - INFO - Batch 107: Inserted 31107 rows (Total: 3282351)
+2025-12-09 20:45:58,336 - INFO - Batch 108: Inserted 30907 rows (Total: 3313258)
+2025-12-09 20:46:02,591 - INFO - Batch 109: Inserted 30927 rows (Total: 3344185)
+2025-12-09 20:46:06,956 - INFO - Batch 110: Inserted 31020 rows (Total: 3375205)
+2025-12-09 20:46:11,195 - INFO - Batch 111: Inserted 31019 rows (Total: 3406224)
+2025-12-09 20:46:15,466 - INFO - Batch 112: Inserted 31057 rows (Total: 3437281)
+2025-12-09 20:46:20,124 - INFO - Batch 113: Inserted 31106 rows (Total: 3468387)
+2025-12-09 20:46:24,396 - INFO - Batch 114: Inserted 31230 rows (Total: 3499617)
+2025-12-09 20:46:28,756 - INFO - Batch 115: Inserted 31662 rows (Total: 3531279)
+2025-12-09 20:46:33,043 - INFO - Batch 116: Inserted 31419 rows (Total: 3562698)
+2025-12-09 20:46:37,353 - INFO - Batch 117: Inserted 31220 rows (Total: 3593918)
+2025-12-09 20:46:41,705 - INFO - Batch 118: Inserted 31170 rows (Total: 3625088)
+2025-12-09 20:46:46,070 - INFO - Batch 119: Inserted 31054 rows (Total: 3656142)
+2025-12-09 20:46:50,515 - INFO - Batch 120: Inserted 31021 rows (Total: 3687163)
+2025-12-09 20:46:55,012 - INFO - Batch 121: Inserted 31144 rows (Total: 3718307)
+2025-12-09 20:46:59,464 - INFO - Batch 122: Inserted 31517 rows (Total: 3749824)
+2025-12-09 20:47:03,868 - INFO - Batch 123: Inserted 31452 rows (Total: 3781276)
+2025-12-09 20:47:08,201 - INFO - Batch 124: Inserted 31348 rows (Total: 3812624)
+2025-12-09 20:47:12,476 - INFO - Batch 125: Inserted 31326 rows (Total: 3843950)
+2025-12-09 20:47:16,806 - INFO - Batch 126: Inserted 31174 rows (Total: 3875124)
+2025-12-09 20:47:21,169 - INFO - Batch 127: Inserted 31248 rows (Total: 3906372)
+2025-12-09 20:47:25,543 - INFO - Batch 128: Inserted 31207 rows (Total: 3937579)
+2025-12-09 20:47:30,271 - INFO - Batch 129: Inserted 31130 rows (Total: 3968709)
+2025-12-09 20:47:34,538 - INFO - Batch 130: Inserted 31118 rows (Total: 3999827)
+2025-12-09 20:47:38,813 - INFO - Batch 131: Inserted 31170 rows (Total: 4030997)
+2025-12-09 20:47:43,062 - INFO - Batch 132: Inserted 31216 rows (Total: 4062213)
+2025-12-09 20:47:47,398 - INFO - Batch 133: Inserted 31359 rows (Total: 4093572)
+2025-12-09 20:47:51,699 - INFO - Batch 134: Inserted 31358 rows (Total: 4124930)
+2025-12-09 20:47:56,050 - INFO - Batch 135: Inserted 31144 rows (Total: 4156074)
+2025-12-09 20:48:00,377 - INFO - Batch 136: Inserted 31217 rows (Total: 4187291)
+2025-12-09 20:48:04,702 - INFO - Batch 137: Inserted 31312 rows (Total: 4218603)
+2025-12-09 20:48:08,977 - INFO - Batch 138: Inserted 31224 rows (Total: 4249827)
+2025-12-09 20:48:13,349 - INFO - Batch 139: Inserted 31208 rows (Total: 4281035)
+2025-12-09 20:48:17,711 - INFO - Batch 140: Inserted 31333 rows (Total: 4312368)
+2025-12-09 20:48:22,090 - INFO - Batch 141: Inserted 31346 rows (Total: 4343714)
+2025-12-09 20:48:26,497 - INFO - Batch 142: Inserted 31533 rows (Total: 4375247)
+2025-12-09 20:48:30,862 - INFO - Batch 143: Inserted 31536 rows (Total: 4406783)
+2025-12-09 20:48:35,185 - INFO - Batch 144: Inserted 31282 rows (Total: 4438065)
+2025-12-09 20:48:39,922 - INFO - Batch 145: Inserted 31257 rows (Total: 4469322)
+2025-12-09 20:48:44,316 - INFO - Batch 146: Inserted 31363 rows (Total: 4500685)
+2025-12-09 20:48:48,689 - INFO - Batch 147: Inserted 31195 rows (Total: 4531880)
+2025-12-09 20:48:53,067 - INFO - Batch 148: Inserted 31187 rows (Total: 4563067)
+2025-12-09 20:48:57,374 - INFO - Batch 149: Inserted 31164 rows (Total: 4594231)
+2025-12-09 20:49:01,662 - INFO - Batch 150: Inserted 31234 rows (Total: 4625465)
+2025-12-09 20:49:06,035 - INFO - Batch 151: Inserted 31271 rows (Total: 4656736)
+2025-12-09 20:49:10,496 - INFO - Batch 152: Inserted 31504 rows (Total: 4688240)
+2025-12-09 20:49:14,921 - INFO - Batch 153: Inserted 31396 rows (Total: 4719636)
+2025-12-09 20:49:19,239 - INFO - Batch 154: Inserted 31347 rows (Total: 4750983)
+2025-12-09 20:49:23,574 - INFO - Batch 155: Inserted 31289 rows (Total: 4782272)
+2025-12-09 20:49:27,929 - INFO - Batch 156: Inserted 31332 rows (Total: 4813604)
+2025-12-09 20:49:32,243 - INFO - Batch 157: Inserted 31342 rows (Total: 4844946)
+2025-12-09 20:49:36,643 - INFO - Batch 158: Inserted 31255 rows (Total: 4876201)
+2025-12-09 20:49:41,040 - INFO - Batch 159: Inserted 31340 rows (Total: 4907541)
+2025-12-09 20:49:45,384 - INFO - Batch 160: Inserted 31499 rows (Total: 4939040)
+2025-12-09 20:49:50,201 - INFO - Batch 161: Inserted 31572 rows (Total: 4970612)
+2025-12-09 20:49:54,584 - INFO - Batch 162: Inserted 31523 rows (Total: 5002135)
+2025-12-09 20:49:59,017 - INFO - Batch 163: Inserted 31503 rows (Total: 5033638)
+2025-12-09 20:50:03,297 - INFO - Batch 164: Inserted 31269 rows (Total: 5064907)
+2025-12-09 20:50:07,577 - INFO - Batch 165: Inserted 31468 rows (Total: 5096375)
+2025-12-09 20:50:11,982 - INFO - Batch 166: Inserted 31385 rows (Total: 5127760)
+2025-12-09 20:50:16,572 - INFO - Batch 167: Inserted 31327 rows (Total: 5159087)
+2025-12-09 20:50:21,009 - INFO - Batch 168: Inserted 31410 rows (Total: 5190497)
+2025-12-09 20:50:25,559 - INFO - Batch 169: Inserted 31408 rows (Total: 5221905)
+2025-12-09 20:50:30,222 - INFO - Batch 170: Inserted 31571 rows (Total: 5253476)
+2025-12-09 20:50:34,704 - INFO - Batch 171: Inserted 31480 rows (Total: 5284956)
+2025-12-09 20:50:39,223 - INFO - Batch 172: Inserted 31277 rows (Total: 5316233)
+2025-12-09 20:50:43,590 - INFO - Batch 173: Inserted 31506 rows (Total: 5347739)
+2025-12-09 20:50:48,018 - INFO - Batch 174: Inserted 31546 rows (Total: 5379285)
+2025-12-09 20:50:52,504 - INFO - Batch 175: Inserted 31575 rows (Total: 5410860)
+2025-12-09 20:50:56,979 - INFO - Batch 176: Inserted 31655 rows (Total: 5442515)
+2025-12-09 20:51:01,732 - INFO - Batch 177: Inserted 31663 rows (Total: 5474178)
+2025-12-09 20:51:06,298 - INFO - Batch 178: Inserted 31973 rows (Total: 5506151)
+2025-12-09 20:51:10,760 - INFO - Batch 179: Inserted 31752 rows (Total: 5537903)
+2025-12-09 20:51:15,332 - INFO - Batch 180: Inserted 31667 rows (Total: 5569570)
+2025-12-09 20:51:19,772 - INFO - Batch 181: Inserted 31676 rows (Total: 5601246)
+2025-12-09 20:51:24,258 - INFO - Batch 182: Inserted 31750 rows (Total: 5632996)
+2025-12-09 20:51:28,695 - INFO - Batch 183: Inserted 31745 rows (Total: 5664741)
+2025-12-09 20:51:33,206 - INFO - Batch 184: Inserted 31889 rows (Total: 5696630)
+2025-12-09 20:51:37,707 - INFO - Batch 185: Inserted 32009 rows (Total: 5728639)
+2025-12-09 20:51:42,160 - INFO - Batch 186: Inserted 31878 rows (Total: 5760517)
+2025-12-09 20:51:46,519 - INFO - Batch 187: Inserted 31773 rows (Total: 5792290)
+2025-12-09 20:51:51,024 - INFO - Batch 188: Inserted 31840 rows (Total: 5824130)
+2025-12-09 20:51:55,591 - INFO - Batch 189: Inserted 31808 rows (Total: 5855938)
+2025-12-09 20:51:59,996 - INFO - Batch 190: Inserted 31768 rows (Total: 5887706)
+2025-12-09 20:52:04,316 - INFO - Batch 191: Inserted 31754 rows (Total: 5919460)
+2025-12-09 20:52:08,657 - INFO - Batch 192: Inserted 31762 rows (Total: 5951222)
+2025-12-09 20:52:13,582 - INFO - Batch 193: Inserted 31754 rows (Total: 5982976)
+2025-12-09 20:52:18,000 - INFO - Batch 194: Inserted 31694 rows (Total: 6014670)
+2025-12-09 20:52:22,397 - INFO - Batch 195: Inserted 31825 rows (Total: 6046495)
+2025-12-09 20:52:26,965 - INFO - Batch 196: Inserted 31914 rows (Total: 6078409)
+2025-12-09 20:52:31,454 - INFO - Batch 197: Inserted 31913 rows (Total: 6110322)
+2025-12-09 20:52:35,885 - INFO - Batch 198: Inserted 32006 rows (Total: 6142328)
+2025-12-09 20:52:40,292 - INFO - Batch 199: Inserted 31831 rows (Total: 6174159)
+2025-12-09 20:52:44,798 - INFO - Batch 200: Inserted 31760 rows (Total: 6205919)
+2025-12-09 20:52:49,197 - INFO - Batch 201: Inserted 31542 rows (Total: 6237461)
+2025-12-09 20:52:53,623 - INFO - Batch 202: Inserted 31448 rows (Total: 6268909)
+2025-12-09 20:52:58,002 - INFO - Batch 203: Inserted 31351 rows (Total: 6300260)
+2025-12-09 20:53:02,278 - INFO - Batch 204: Inserted 31542 rows (Total: 6331802)
+2025-12-09 20:53:06,718 - INFO - Batch 205: Inserted 31680 rows (Total: 6363482)
+2025-12-09 20:53:11,111 - INFO - Batch 206: Inserted 31277 rows (Total: 6394759)
+2025-12-09 20:53:15,412 - INFO - Batch 207: Inserted 31282 rows (Total: 6426041)
+2025-12-09 20:53:19,671 - INFO - Batch 208: Inserted 31290 rows (Total: 6457331)
+2025-12-09 20:53:24,502 - INFO - Batch 209: Inserted 31438 rows (Total: 6488769)
+2025-12-09 20:53:28,965 - INFO - Batch 210: Inserted 31540 rows (Total: 6520309)
+2025-12-09 20:53:33,439 - INFO - Batch 211: Inserted 31460 rows (Total: 6551769)
+2025-12-09 20:53:37,837 - INFO - Batch 212: Inserted 31504 rows (Total: 6583273)
+2025-12-09 20:53:42,329 - INFO - Batch 213: Inserted 31707 rows (Total: 6614980)
+2025-12-09 20:53:46,953 - INFO - Batch 214: Inserted 31853 rows (Total: 6646833)
+2025-12-09 20:53:51,388 - INFO - Batch 215: Inserted 31659 rows (Total: 6678492)
+2025-12-09 20:53:56,011 - INFO - Batch 216: Inserted 31500 rows (Total: 6709992)
+2025-12-09 20:54:00,419 - INFO - Batch 217: Inserted 31523 rows (Total: 6741515)
+2025-12-09 20:54:04,796 - INFO - Batch 218: Inserted 31565 rows (Total: 6773080)
+2025-12-09 20:54:09,264 - INFO - Batch 219: Inserted 31854 rows (Total: 6804934)
+2025-12-09 20:54:13,680 - INFO - Batch 220: Inserted 31599 rows (Total: 6836533)
+2025-12-09 20:54:17,922 - INFO - Batch 221: Inserted 31483 rows (Total: 6868016)
+2025-12-09 20:54:22,191 - INFO - Batch 222: Inserted 31409 rows (Total: 6899425)
+2025-12-09 20:54:26,579 - INFO - Batch 223: Inserted 31492 rows (Total: 6930917)
+2025-12-09 20:54:31,073 - INFO - Batch 224: Inserted 31469 rows (Total: 6962386)
+2025-12-09 20:54:35,990 - INFO - Batch 225: Inserted 31522 rows (Total: 6993908)
+2025-12-09 20:54:40,577 - INFO - Batch 226: Inserted 31571 rows (Total: 7025479)
+2025-12-09 20:54:44,987 - INFO - Batch 227: Inserted 31570 rows (Total: 7057049)
+2025-12-09 20:54:49,449 - INFO - Batch 228: Inserted 31486 rows (Total: 7088535)
+2025-12-09 20:54:53,834 - INFO - Batch 229: Inserted 31428 rows (Total: 7119963)
+2025-12-09 20:54:58,209 - INFO - Batch 230: Inserted 31377 rows (Total: 7151340)
+2025-12-09 20:55:02,565 - INFO - Batch 231: Inserted 31468 rows (Total: 7182808)
+2025-12-09 20:55:07,002 - INFO - Batch 232: Inserted 31421 rows (Total: 7214229)
+2025-12-09 20:55:11,500 - INFO - Batch 233: Inserted 31791 rows (Total: 7246020)
+2025-12-09 20:55:16,001 - INFO - Batch 234: Inserted 32053 rows (Total: 7278073)
+2025-12-09 20:55:20,337 - INFO - Batch 235: Inserted 31737 rows (Total: 7309810)
+2025-12-09 20:55:24,804 - INFO - Batch 236: Inserted 31598 rows (Total: 7341408)
+2025-12-09 20:55:29,144 - INFO - Batch 237: Inserted 31696 rows (Total: 7373104)
+2025-12-09 20:55:33,578 - INFO - Batch 238: Inserted 31723 rows (Total: 7404827)
+2025-12-09 20:55:38,022 - INFO - Batch 239: Inserted 31700 rows (Total: 7436527)
+2025-12-09 20:55:42,477 - INFO - Batch 240: Inserted 31687 rows (Total: 7468214)
+2025-12-09 20:55:47,296 - INFO - Batch 241: Inserted 31737 rows (Total: 7499951)
+2025-12-09 20:55:51,655 - INFO - Batch 242: Inserted 31651 rows (Total: 7531602)
+2025-12-09 20:55:56,085 - INFO - Batch 243: Inserted 31562 rows (Total: 7563164)
+2025-12-09 20:56:00,381 - INFO - Batch 244: Inserted 31563 rows (Total: 7594727)
+2025-12-09 20:56:04,610 - INFO - Batch 245: Inserted 31528 rows (Total: 7626255)
+2025-12-09 20:56:08,887 - INFO - Batch 246: Inserted 31549 rows (Total: 7657804)
+2025-12-09 20:56:13,273 - INFO - Batch 247: Inserted 31544 rows (Total: 7689348)
+2025-12-09 20:56:17,760 - INFO - Batch 248: Inserted 32003 rows (Total: 7721351)
+2025-12-09 20:56:22,329 - INFO - Batch 249: Inserted 32169 rows (Total: 7753520)
+2025-12-09 20:56:26,849 - INFO - Batch 250: Inserted 31904 rows (Total: 7785424)
+2025-12-09 20:56:31,355 - INFO - Batch 251: Inserted 31820 rows (Total: 7817244)
+2025-12-09 20:56:35,842 - INFO - Batch 252: Inserted 31872 rows (Total: 7849116)
+2025-12-09 20:56:40,245 - INFO - Batch 253: Inserted 31913 rows (Total: 7881029)
+2025-12-09 20:56:44,694 - INFO - Batch 254: Inserted 31870 rows (Total: 7912899)
+2025-12-09 20:56:49,036 - INFO - Batch 255: Inserted 31829 rows (Total: 7944728)
+2025-12-09 20:56:53,083 - INFO - Batch 256: Inserted 31927 rows (Total: 7976655)
+2025-12-09 20:56:57,610 - INFO - Batch 257: Inserted 31818 rows (Total: 8008473)
+2025-12-09 20:57:01,626 - INFO - Batch 258: Inserted 31731 rows (Total: 8040204)
+2025-12-09 20:57:05,860 - INFO - Batch 259: Inserted 31686 rows (Total: 8071890)
+2025-12-09 20:57:10,118 - INFO - Batch 260: Inserted 31625 rows (Total: 8103515)
+2025-12-09 20:57:14,606 - INFO - Batch 261: Inserted 31717 rows (Total: 8135232)
+2025-12-09 20:57:19,095 - INFO - Batch 262: Inserted 31570 rows (Total: 8166802)
+2025-12-09 20:57:23,406 - INFO - Batch 263: Inserted 31580 rows (Total: 8198382)
+2025-12-09 20:57:27,781 - INFO - Batch 264: Inserted 31744 rows (Total: 8230126)
+2025-12-09 20:57:32,254 - INFO - Batch 265: Inserted 32279 rows (Total: 8262405)
+2025-12-09 20:57:36,830 - INFO - Batch 266: Inserted 32042 rows (Total: 8294447)
+2025-12-09 20:57:41,337 - INFO - Batch 267: Inserted 31809 rows (Total: 8326256)
+2025-12-09 20:57:45,740 - INFO - Batch 268: Inserted 31831 rows (Total: 8358087)
+2025-12-09 20:57:50,125 - INFO - Batch 269: Inserted 31902 rows (Total: 8389989)
+2025-12-09 20:57:54,502 - INFO - Batch 270: Inserted 31948 rows (Total: 8421937)
+2025-12-09 20:57:58,915 - INFO - Batch 271: Inserted 31850 rows (Total: 8453787)
+2025-12-09 20:58:03,329 - INFO - Batch 272: Inserted 31891 rows (Total: 8485678)
+2025-12-09 20:58:08,097 - INFO - Batch 273: Inserted 31964 rows (Total: 8517642)
+2025-12-09 20:58:12,611 - INFO - Batch 274: Inserted 31896 rows (Total: 8549538)
+2025-12-09 20:58:17,077 - INFO - Batch 275: Inserted 31806 rows (Total: 8581344)
+2025-12-09 20:58:21,416 - INFO - Batch 276: Inserted 31764 rows (Total: 8613108)
+2025-12-09 20:58:25,800 - INFO - Batch 277: Inserted 31776 rows (Total: 8644884)
+2025-12-09 20:58:30,151 - INFO - Batch 278: Inserted 31797 rows (Total: 8676681)
+2025-12-09 20:58:34,512 - INFO - Batch 279: Inserted 31859 rows (Total: 8708540)
+2025-12-09 20:58:38,948 - INFO - Batch 280: Inserted 31934 rows (Total: 8740474)
+2025-12-09 20:58:43,425 - INFO - Batch 281: Inserted 32044 rows (Total: 8772518)
+2025-12-09 20:58:47,971 - INFO - Batch 282: Inserted 32061 rows (Total: 8804579)
+2025-12-09 20:58:52,505 - INFO - Batch 283: Inserted 32442 rows (Total: 8837021)
+2025-12-09 20:58:55,660 - INFO - Batch 284: Inserted 21504 rows (Total: 8858525)
+2025-12-09 20:58:55,687 - INFO - Completed: Inserted 8858525 total rows into 'sample_data'
+2025-12-09 20:58:55,736 - INFO - Loaded sample_clean.csv into PostgreSQL table 'sample_data'
+2025-12-09 20:58:55,736 - INFO - Cleaned up temporary file: /var/folders/hl/jb8ttjmj09b7wcl1t9q8d3l80000gn/T/tmp92pj59du.csv
+2025-12-09 20:58:55,736 - INFO - Transfer to PostgreSQL completed!
+2025-12-09 20:58:55,753 - INFO - [Stage 2/3] Completed
+
+2025-12-09 20:58:55,753 - INFO - [Stage 3/3] Postgres to Gold
+2025-12-09 20:58:55,753 - INFO - ------------------------------------------------------------
+2025-12-09 20:58:55,785 - INFO - Bucket 'gold' already exists
+2025-12-09 20:58:55,888 - INFO - Reading data from PostgreSQL table 'sample_data'
+2025-12-09 20:58:56,001 - INFO - Cleaned up temporary file: /var/folders/hl/jb8ttjmj09b7wcl1t9q8d3l80000gn/T/tmpg6xuy4j7.csv
+2025-12-09 20:58:56,001 - ERROR - Pipeline failed: 'NoneType' object is not iterable
+2025-12-09 21:01:57,286 - INFO - ============================================================
+2025-12-09 21:01:57,286 - INFO - Starting ETL Pipeline
+2025-12-09 21:01:57,286 - INFO - ============================================================
+2025-12-09 21:01:57,286 - INFO - 
+[Stage 1/3] Raw to Clean
+2025-12-09 21:01:57,286 - INFO - ------------------------------------------------------------
+2025-12-09 21:01:57,380 - INFO - Bucket 'raw' already exists
+2025-12-09 21:01:57,383 - INFO - Bucket 'clean' already exists
+2025-12-09 21:01:57,391 - INFO - Processing: npidata_pfile_20050523-20250413.csv
+2025-12-09 21:01:57,392 - INFO - Downloading npidata_pfile_20050523-20250413.csv to temporary file...
+2025-12-09 21:02:42,233 - INFO - Scanning CSV with lazy evaluation...
+2025-12-09 21:02:42,360 - INFO - Collecting and processing data with streaming...
+2025-12-09 21:04:05,896 - INFO - Uploaded: sample_clean.csv
+2025-12-09 21:04:06,399 - INFO - Transfer completed!🚚
+2025-12-09 21:04:06,415 - INFO - [Stage 1/3] Completed
+
+2025-12-09 21:04:06,415 - INFO - [Stage 2/3] Clean to Postgres
+2025-12-09 21:04:06,415 - INFO - ------------------------------------------------------------
+2025-12-09 21:04:06,605 - INFO - Processing: sample_clean.csv
+2025-12-09 21:04:06,607 - INFO - Downloading sample_clean.csv to temporary file: /var/folders/hl/jb8ttjmj09b7wcl1t9q8d3l80000gn/T/tmp487umdcl.csv
+2025-12-09 21:04:37,361 - INFO - Table 'sample_data' already exists with 17717050 rows. Skipping insert.
+2025-12-09 21:04:37,363 - INFO - Loaded sample_clean.csv into PostgreSQL table 'sample_data'
+2025-12-09 21:04:37,410 - INFO - Cleaned up temporary file: /var/folders/hl/jb8ttjmj09b7wcl1t9q8d3l80000gn/T/tmp487umdcl.csv
+2025-12-09 21:04:37,411 - INFO - Transfer to PostgreSQL completed!
+2025-12-09 21:04:37,413 - INFO - [Stage 2/3] Completed
+
+2025-12-09 21:04:37,413 - INFO - [Stage 3/3] Postgres to Gold
+2025-12-09 21:04:37,413 - INFO - ------------------------------------------------------------
+2025-12-09 21:04:37,429 - INFO - Bucket 'gold' already exists
+2025-12-09 21:04:37,439 - INFO - Reading data from PostgreSQL table 'sample_data'
+2025-12-09 21:13:03,584 - INFO - ============================================================
+2025-12-09 21:13:03,584 - INFO - Starting ETL Pipeline
+2025-12-09 21:13:03,584 - INFO - ============================================================
+2025-12-09 21:13:03,584 - INFO - 
+[Stage 1/3] Raw to Clean
+2025-12-09 21:13:03,584 - INFO - ------------------------------------------------------------
+2025-12-09 21:13:03,696 - INFO - Bucket 'raw' already exists
+2025-12-09 21:13:03,698 - INFO - Bucket 'clean' already exists
+2025-12-09 21:13:03,707 - INFO - Processing: npidata_pfile_20050523-20250413.csv
+2025-12-09 21:13:03,708 - INFO - Downloading npidata_pfile_20050523-20250413.csv to temporary file...
+2025-12-09 21:13:45,463 - INFO - Scanning CSV with lazy evaluation...
+2025-12-09 21:13:45,570 - INFO - Collecting and processing data with streaming...
+2025-12-09 21:15:07,747 - INFO - Uploaded: sample_clean.csv
+2025-12-09 21:15:07,924 - INFO - Transfer completed!🚚
+2025-12-09 21:15:07,928 - INFO - [Stage 1/3] Completed
+
+2025-12-09 21:15:07,928 - INFO - [Stage 2/3] Clean to Postgres
+2025-12-09 21:15:07,928 - INFO - ------------------------------------------------------------
+2025-12-09 21:15:08,112 - INFO - Processing: sample_clean.csv
+2025-12-09 21:15:08,112 - INFO - Downloading sample_clean.csv to temporary file: /var/folders/hl/jb8ttjmj09b7wcl1t9q8d3l80000gn/T/tmp6rceto32.csv
+2025-12-09 21:15:40,676 - INFO - Table 'sample_data' already exists with 17717050 rows. Skipping insert.
+2025-12-09 21:15:40,682 - INFO - Loaded sample_clean.csv into PostgreSQL table 'sample_data'
+2025-12-09 21:15:40,730 - INFO - Cleaned up temporary file: /var/folders/hl/jb8ttjmj09b7wcl1t9q8d3l80000gn/T/tmp6rceto32.csv
+2025-12-09 21:15:40,731 - INFO - Transfer to PostgreSQL completed!
+2025-12-09 21:15:40,744 - INFO - [Stage 2/3] Completed
+
+2025-12-09 21:15:40,744 - INFO - [Stage 3/3] Postgres to Gold
+2025-12-09 21:15:40,744 - INFO - ------------------------------------------------------------
+2025-12-09 21:15:40,772 - INFO - Bucket 'gold' already exists
+2025-12-09 21:15:40,786 - INFO - Reading data from PostgreSQL table 'sample_data'
+2025-12-09 21:15:40,830 - INFO - Cleaned up temporary file: /var/folders/hl/jb8ttjmj09b7wcl1t9q8d3l80000gn/T/tmp_usrr1_7.csv
+2025-12-09 21:15:40,831 - ERROR - Pipeline failed: 'NoneType' object is not iterable
+2025-12-09 21:17:01,231 - INFO - ============================================================
+2025-12-09 21:17:01,231 - INFO - Starting ETL Pipeline
+2025-12-09 21:17:01,231 - INFO - ============================================================
+2025-12-09 21:17:01,231 - INFO - 
+[Stage 1/3] Raw to Clean
+2025-12-09 21:17:01,231 - INFO - ------------------------------------------------------------
+2025-12-09 21:17:01,298 - INFO - Bucket 'raw' already exists
+2025-12-09 21:17:01,300 - INFO - Bucket 'clean' already exists
+2025-12-09 21:17:01,306 - INFO - Processing: npidata_pfile_20050523-20250413.csv
+2025-12-09 21:17:01,307 - INFO - Downloading npidata_pfile_20050523-20250413.csv to temporary file...
+2025-12-09 21:17:43,803 - INFO - Scanning CSV with lazy evaluation...
+2025-12-09 21:17:43,922 - INFO - Collecting and processing data with streaming...
+2025-12-09 21:19:09,743 - INFO - Uploaded: sample_clean.csv
+2025-12-09 21:19:09,946 - INFO - Transfer completed!🚚
+2025-12-09 21:19:09,949 - INFO - [Stage 1/3] Completed
+
+2025-12-09 21:19:09,949 - INFO - [Stage 2/3] Clean to Postgres
+2025-12-09 21:19:09,949 - INFO - ------------------------------------------------------------
+2025-12-09 21:19:10,091 - INFO - Processing: sample_clean.csv
+2025-12-09 21:19:10,092 - INFO - Downloading sample_clean.csv to temporary file: /var/folders/hl/jb8ttjmj09b7wcl1t9q8d3l80000gn/T/tmpv10mixxa.csv
+2025-12-09 21:19:39,897 - INFO - Table 'sample_data' already exists with 17717050 rows. Skipping insert.
+2025-12-09 21:19:39,899 - INFO - Loaded sample_clean.csv into PostgreSQL table 'sample_data'
+2025-12-09 21:19:39,936 - INFO - Cleaned up temporary file: /var/folders/hl/jb8ttjmj09b7wcl1t9q8d3l80000gn/T/tmpv10mixxa.csv
+2025-12-09 21:19:39,936 - INFO - Transfer to PostgreSQL completed!
+2025-12-09 21:19:40,052 - INFO - [Stage 2/3] Completed
+
+2025-12-09 21:19:40,052 - INFO - [Stage 3/3] Postgres to Gold
+2025-12-09 21:19:40,052 - INFO - ------------------------------------------------------------
+2025-12-09 21:19:40,117 - INFO - Bucket 'gold' already exists
+2025-12-09 21:19:40,127 - INFO - Reading data from PostgreSQL table 'sample_data'
+2025-12-09 21:19:40,138 - INFO - Starting streaming read from 'sample_data' with batch_size=100000
+2025-12-09 21:20:57,916 - INFO - Completed: Wrote 17717050 total rows to '/var/folders/hl/jb8ttjmj09b7wcl1t9q8d3l80000gn/T/tmpzqklacxh.csv'
+2025-12-09 21:20:57,918 - INFO - Uploading to gold bucket: sample_gold.csv
+2025-12-09 21:21:38,329 - INFO - Uploaded to gold bucket: sample_gold.csv
+2025-12-09 21:21:38,330 - INFO - Transfer to gold bucket completed!
+2025-12-09 21:21:38,546 - INFO - Cleaned up temporary file: /var/folders/hl/jb8ttjmj09b7wcl1t9q8d3l80000gn/T/tmpzqklacxh.csv
+2025-12-09 21:21:38,546 - INFO - [Stage 3/3] Completed
+
+2025-12-09 21:21:38,546 - INFO - ============================================================
+2025-12-09 21:21:38,546 - INFO - Pipeline completed successfully!
+2025-12-09 21:21:38,546 - INFO - ============================================================
